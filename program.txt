@@ -1,0 +1,307 @@
+<html>
+    <head>
+        <title> Explore Bharat </title>
+        <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo to the Side</title>
+    <link rel="stylesheet" href="styles.css">
+    </head>
+
+<body>
+    <center>  <h1 style="font-family: 'Oswald', sans-serif;">EXPLORE BHARAT</h1></center>
+    <div class="marquee-container">
+        <marquee behavior="scroll" direction="left" style="background-color: rgb(215, 75, 75);">
+         Incredible !ndia
+        </marquee>
+    
+    <center>
+    <div class="container">
+        <img src="taj.png" alt="Description of photo" class="side-photo">
+        
+    </div>
+    <h2 style="color: rgb(9, 9, 9); background-color: rgb(216, 83, 83);"><b>ABOUT INDIA</b></h2>
+  
+    <p style="color:rgb(2, 3, 4);">
+        India is a country where culture resonates, tradition speaks, beauty entices,<br>
+         and variety fascinates. India’s religious, linguistic, and cultural diversity is unsurpassed.<br>
+          India is known for its rich history, many ethnicities, and enormous landscapes.<br><br>
+        In the words of Mark Twain, “India is the cradle of the human race, the birthplace of human speech,<br>
+         the mother of history, the grandmother of legend and the great-grandmother of tradition.”
+    </p></center>
+    <div class="container">
+        &emsp;&emsp;&emsp;&emsp; &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+        <img src="india.webp" alt="Description of photo" class="side-photo">
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+    </div>
+    <center><h3 style="background-color: rgb(210, 85, 85);">TOP DESTINATIONS IN INDIA</h3></center>
+    <center>
+    <div class="container">
+        &emsp;&emsp;&emsp;&emsp;&emsp;
+        <img src="Khajuraho.jpg" alt="Khajuraho" class="clickable-img"  width="300" height="200"
+        data-title="Khajuraho, Madhya Pradesh"
+        data-description="Famous for its ancient temples and intricate sculptures.">&emsp;&emsp;
+<img src="Chattisgarh.jpg" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="Varanasi.jpg" alt="Varanasi" class="clickable-img"  width="300" height="200"
+         data-title="Varanasi, Uttar Pradesh"
+         data-description="One of the world's oldest cities, known for its ghats and spiritual significance.">&emsp;&emsp;
+         <img src="Jaisalmer.jpg" alt="Jaisalmer" class="clickable-img"
+         data-title="Jaisalmer, Rajasthan"
+         data-description="The Golden City of India, known for its desert safaris and Jaisalmer Fort.">
+    <br>
+    </div>
+    <div class="container">
+        &emsp;&emsp;&emsp;&emsp;&emsp;
+<img src="Nubra-Valley.jpg" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="Leh.jpg" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="Pangong-Tso.jpg" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="Mahabalipuram.jpg" alt="Photo 2" width="300" height="200"><br>
+    </div>
+<div class="container">
+    &emsp;&emsp;&emsp;&emsp;&emsp;
+<img src="Alleppey.jpg" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="Periyar-National-Park.jpg" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="Pelling.jpg" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="Mumbai.jpg" alt="Photo 2" width="300" height="200"><br>
+</div>
+<div class="container">  
+    &emsp;&emsp;&emsp;&emsp;&emsp;
+<img src="Mandawa.jpg" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="Kalimpong.jpg" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="Goa.jpg" alt="Goa" class="clickable-img" 
+         data-title="Goa, India"
+         data-description="A coastal paradise famous for its beaches, nightlife, and Portuguese heritage.">&emsp;&emsp;
+<img src="orccha.jpg" alt="Photo 2" width="300" height="200">
+    </div>
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 id="modal-title"></h2>
+            <img id="modal-image" src="" alt="Image">
+            <p id="modal-description"></p>
+        </div>
+    </div>
+   </center>
+   <br><br>
+   <center><h3 style="background-color: rgb(216, 60, 60);">LUXURY TRAINS</h3></center>
+      <div class="container1">
+        &emsp;&emsp;&emsp;&emsp;
+        <img src="maharajas-express-special-train.png" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="Palace-on-wheels-special-train.png" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="Deccan-Odyssey-special-train.png" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="Golden-Chariot-special-train.png" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+      </div>
+      <br><br>
+      <center><h3 style="background-color: rgb(207, 68, 68);">LUXURY HOTELS</h3></center>
+      <div class="container2">
+        &emsp;&emsp;&emsp;&emsp;
+        <img src="Umaid-Bhawan-circle.png" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="stok-place-Ladhak.png" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="Taj-Lake-Palace.png" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="Carnoustie-Ayurveda-circle.png" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+     </div>
+     <br><br>
+     <center><h3 style="background-color: rgb(215, 53, 53);"> THE REAL INDIA REVEALED </h3></center>
+     <div class="video-container">
+        <video width="600" controls>
+          <source src="satwik india.mp4" type="video/mp4">
+        </video>
+      </div>
+      <center><h3 style="background-color: rgb(215, 53, 53);"> Exquisite crafts
+        <br>of timeless tradition </h3></center>
+      <div class="container6">
+        <div class="card">
+            <img src="west bengal.jpeg" alt="Santipore Saree">
+            <div class="card-content">
+                <p class="state">West Bengal</p>
+                <h3>Santipore Saree</h3>
+            </div>
+        </div>
+        <div class="card">
+            <img src="andhra.jpeg" alt="Durgi Stone Carvings">
+            <div class="card-content">
+                <p class="state">Andhra Pradesh</p>
+                <h3>Durgi Stone Carvings</h3>
+            </div>
+        </div>
+        <div class="card">
+            <img src="assam.jpeg" alt="Muga Silk">
+            <div class="card-content">
+                <p class="state">Assam</p>
+                <h3>Muga Silk</h3>
+            </div>
+        </div><div class="card">
+            <img src="bhiar.jpeg" alt="Khatwa Patch Work">
+            <div class="card-content">
+                <p class="state">Bihar</p>
+                <h3>Applique – Khatwa Patch Work of Bihar</h3>
+            </div>
+        </div>
+        <div class="card">
+            <img src="punjab.jpeg" alt="Phulkari">
+            <div class="card-content">
+                <p class="state">punjab</p>
+                <h3>Phulkari</h3>
+            </div>
+        </div>
+        <div class="card">
+            <img src="chhatisgarh.jpeg" alt="Bastar Dhokra">
+            <div class="card-content">
+                <p class="state">chhattisgarh</p>
+                <h3>Bastar Dhokra</h3>
+            </div>
+        </div>
+        <div class="card">
+            <img src="Telegana.jpeg" alt="Silver Filigree of Karimnagar">
+            <div class="card-content">
+                <p class="state"> Telengana </p>
+                <h3>Silver Filigree of Karimnagar</h3>
+            </div>
+        </div>
+        <div class="card">
+            <img src="gujarat.jpeg" alt=" Patan Patola">
+            <div class="card-content">
+                <p class="state">Gujarat</p>
+                <h3>Patan Patola</h3>
+            </div>
+        </div>
+        <div class="card">
+            <img src="rajasthan.jpeg" alt="kathputlis">
+            <div class="card-content">
+                <p class="state">rajasthan</p>
+                <h3>kathputlis</h3>
+            </div>
+        </div>
+    </div>
+    <br><br>
+    <div class="form-container" id="formContainer">
+        <h7>Indian Tourism Registration Form</h7>
+        <form id="tourismForm">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" name="fullName" required>
+    
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+    
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" required>
+    
+            <label for="destination">Preferred Destination in India</label>
+            <select id="destination" name="destination" required>
+                <option value="agra">Agra - Taj Mahal</option>
+                <option value="jaipur">Jaipur - Pink City</option>
+                <option value="kerala">Kerala - Backwaters</option>
+                <option value="goa">Goa - Beaches</option>
+                <option value="kashmir">Kashmir - Paradise on Earth</option>
+                <option value="delhi">Delhi - Historical Monuments</option>
+                <option value="mumbai">Mumbai - Gateway of India</option>
+                <option value="varanasi">Varanasi - Spiritual Capital</option>
+                <option value="rishikesh">Rishikesh - Yoga & Adventure</option>
+                <option value="andaman">Andaman & Nicobar - Tropical Paradise</option>
+                <option value="ladakh">Ladakh - Himalayan Adventure</option>
+                <option value="mysore">Mysore - Royal Heritage</option>
+                <option value="ooty">Ooty - Scenic Hill Station</option>
+                <option value="shillong">Shillong - Scotland of the East</option>
+                <option value="amritsar">Amritsar - Golden Temple</option>
+                <option value="coorg">Coorg - Coffee Plantations</option>
+                <option value="hampi">Hampi - Ancient Ruins</option>
+                <option value="darjeeling">Darjeeling - Tea Gardens</option>
+                <option value="sundarbans">Sundarbans - Mangrove Forests</option>
+                <option value="ranthambore">Ranthambore - Wildlife Safari</option>
+                <option value="kodaikanal">Kodaikanal - Princess of Hill Stations</option>
+                <option value="manali">Manali - Snow Capped Peaks</option>
+                <option value="jaisalmer">Jaisalmer - Golden Desert</option>
+                <option value="bhubaneswar">Bhubaneswar - Temple City of India</option>
+                <option value="konark">Konark - Sun Temple</option>
+                <option value="madurai">Madurai - Meenakshi Temple</option>
+                <option value="chennai">Chennai - Marina Beach</option>
+                <option value="hyderabad">Hyderabad - Charminar</option>
+                <option value="pondicherry">Pondicherry - French Colonial Charm</option>
+                <option value="mahabalipuram">Mahabalipuram - Shore Temples</option>
+                <option value="vellore">Vellore - Golden Temple</option>
+                <option value="bandipur">Bandipur - National Park</option>
+                <option value="gokarna">Gokarna - Serene Beaches</option>
+                <option value="kanyakumari">Kanyakumari - Southernmost Tip</option>
+                <option value="ellora">Ellora - Ancient Caves</option>
+                <option value="ajanta">Ajanta - Buddhist Caves</option>
+                <option value="patna">Patna - Golghar</option>
+                <option value="bodhgaya">Bodh Gaya - Mahabodhi Temple</option>
+                <option value="gangtok">Gangtok - MG Road</option>
+                <option value="tawang">Tawang - Buddhist Monastery</option>
+                <option value="kaziranga">Kaziranga - Rhino Sanctuary</option>
+                <option value="cherrapunji">Cherrapunji - Living Root Bridges</option>
+                <option value="sikkim">Sikkim - Scenic Landscapes</option>
+                <option value="auli">Auli - Skiing Destination</option>
+                <option value="dehradun">Dehradun - Education Hub</option>
+                <option value="mussoorie">Mussoorie - Queen of Hills</option>
+                <option value="bikaner">Bikaner - Camel Festival</option>
+                <option value="mountabu">Mount Abu - Only Hill Station in Rajasthan</option>
+                <option value="bhopal">Bhopal - Lakes & Mosques</option>
+                <option value="ujjain">Ujjain - Mahakaleshwar Temple</option>
+                <option value="indore">Indore - Rajwada Palace</option>
+                <option value="puri">Puri - Jagannath Temple</option>
+                <option value="silvassa">Silvassa - Wildlife & Nature</option>
+                <option value="daman">Daman - Colonial Heritage</option>
+                <option value="diu">Diu - Portuguese Influence</option>
+                <option value="nashik">Nashik - Vineyards & Temples</option>
+                <option value="saputara">Saputara - Gujarat's Hill Station</option>
+                <option value="rameswaram">Rameswaram - Ramanathaswamy Temple</option>
+                <option value="tirupati">Tirupati - Lord Venkateswara Temple</option>
+                <option value="sanchi">Sanchi - Buddhist Stupa</option>
+                <option value="kutch">Kutch - Rann of Kutch</option>
+                <option value="lonavala">Lonavala - Hill Retreat</option>
+                <option value="mahabaleshwar">Mahabaleshwar - Strawberry Fields</option>
+                <option value="pachmarhi">Pachmarhi - Satpura Ki Rani</option>
+                <option value="dharamshala">Dharamshala - Dalai Lama's Residence</option>
+                <option value="mcleodganj">McLeod Ganj - Tibetan Culture</option>
+                <option value="nagpur">Nagpur - Orange City</option>
+            </select>
+    
+            <label for="travelDate">Preferred Travel Date</label>
+            <input type="date" id="travelDate" name="travelDate" required>
+    
+            <label for="message">Additional Information</label>
+            <textarea id="message" name="message" rows="4" placeholder="Let us know any special requests or preferences."></textarea>
+    
+            <button type="submit">Register Now</button>
+        </form>
+    </div>
+    
+    <div class="form-container hidden" id="successMessage">
+        <h2>Registration Successful!</h2>
+        <p class="success-message">Thank you for registering for your Indian tourism experience.</p>
+        <p>We will contact you soon with more details. If you need further assistance, feel free to <a href="mailto:support@explorebharat.com">contact us</a>.</p>
+    </div>
+    
+    <script>
+        document.getElementById("tourismForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+            document.getElementById("formContainer").classList.add("hidden");
+            document.getElementById("successMessage").classList.remove("hidden");
+        });
+    </script>
+    <script>
+        // JavaScript to handle modal pop-up
+        document.querySelectorAll(".clickable-img").forEach(img => {
+            img.addEventListener("click", function () {
+                document.getElementById("modal-title").textContent = this.getAttribute("data-title");
+                document.getElementById("modal-description").textContent = this.getAttribute("data-description");
+                document.getElementById("modal-image").src = this.src ;
+                document.getElementById("modal").style.display = "block";
+            });
+        });
+    
+        // Close modal when clicking the close button
+        document.querySelector(".close-btn").addEventListener("click", function () {
+            document.getElementById("modal").style.display = "none";
+        });
+    
+        // Close modal when clicking outside of the modal content
+        window.onclick = function(event) {
+            if (event.target == document.getElementById("modal")) {
+                document.getElementById("modal").style.display = "none";
+            }
+        }
+    </script>
+    
+</div>
+</body>

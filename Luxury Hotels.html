@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Hotels in India</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .container2 {
+         display: flex;
+         background-color:rgb(237, 241, 191); /* Light grey background color */
+         padding: 10px; /* Add some padding around the container */
+         width: 1510px;
+        }
+        .header {
+            background: url('https://www.tripsavvy.com/thmb/TM79MFGCpdqvpSV5xxiq45wPnpI=/2121x1414/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-148636425-5a1a724f7d4be800193fd5f3.jpg') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 500px 20px;
+            font-size: 36px;
+            font-weight: bold;
+        }
+        .content {
+            padding: 40px;
+            text-align: center;
+        }
+        .content img {
+            max-width: 100%;
+            height: auto;
+            margin-top: 20px;
+        }
+        .footer {
+            background: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .footer a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        .footer .social-icons {
+            margin-top: 10px;
+        }
+        .footer .social-icons img {
+            width: 30px;
+            margin: 0 5px;
+        }
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 40px;
+        }
+        .gallery img {
+            width: 30%;
+            border-radius: 10px;
+            background-color: antiquewhite;
+        }
+        /* NAVBAR STYLING */
+/* General Styling */
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+
+/* Navbar Styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #004080; /* Dark Blue */
+  padding: 15px 30px;
+  color: white;
+}
+
+/* Logo Section */
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 100px;
+  height: 100px;
+  border-radius: 100%;
+  margin-right: 10px;
+}
+
+.logo-text {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.tagline {
+  font-size: 12px;
+  color: #ddd;
+}
+
+/* Navigation Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li {
+  display: inline-block;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffcc00; /* Gold on Hover */
+}
+
+/* Profile Section */
+.profile-container {
+  position: relative;
+}
+
+#profileBtn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+#profileBtn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+  /* Hotels Dropdown Styling */
+  .dropdown {
+        position: relative;
+    }
+    
+    .dropdown-menu {
+        position: absolute;
+        top: 100%; /* Show below the button */
+        left: 0;
+        background-color: white;
+        border: 1px solid #ccc;
+        padding: 10px;
+        list-style-type: none;
+        display: none;
+        width: 200px;
+        box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+        z-index: 1000; /* Ensures it appears above images */
+    }
+    
+    /* Ensuring proper spacing */
+    .dropdown-menu li {
+        padding: 5px 0;
+    }
+    
+    .dropdown-menu li a {
+        text-decoration: none;
+        color: black;
+        display: block;
+        padding: 5px;
+    }
+    
+    .dropdown-menu li a:hover {
+        background-color: #f0f0f0;
+    }
+    
+    /* Show dropdown when active */
+    .dropdown-menu.show {
+        display: block;
+    }
+    .hidden {
+    display: none;
+}
+
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="LOGO BHARAT.jpg" alt="India Travel Logo">
+            <div class="logo-text">
+                <span>Explore Bharat</span><br>
+                <span class="tagline">Your Virtual Passage to India...</span>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="tourism.html">Home</a></li>
+            <li><a href="Top destinations.html">Destinations</a></li>
+            <li><a href="Luxury trains.html">Luxury Trains</a></li>
+           
+            <li class="dropdown">
+                <a href="Luxury Hotels.html" id="hotelsBtn">Luxury Hotels ▼</a>
+                <ul class="dropdown-menu hidden" id="hotelsDropdown">
+                    <li><a href="Luxury Hotels.html" target="_blank">Luxury Hotels</a></li>
+                    <li><a href="https://www.tajhotels.com/" target="_blank">Taj Hotels</a></li>
+    <li><a href="https://www.oberoihotels.com/" target="_blank">Oberoi Hotels</a></li>
+    <li><a href="https://www.itchotels.com/" target="_blank">ITC Hotels</a></li>
+    <li><a href="https://www.leela.com/" target="_blank">The Leela</a></li>
+    <li><a href="https://www.hyatt.com/" target="_blank">Hyatt Hotels</a></li>
+    <li><a href="https://www.marriott.com/" target="_blank">Marriott Hotels</a></li>
+    <li><a href="https://www.kempinski.com/" target="_blank">Kempinski Hotels</a></li>
+    <li><a href="https://www.aman.com/" target="_blank">Aman Resorts</a></li>
+    <li><a href="https://www.fourseasons.com/" target="_blank">Four Seasons Hotels</a></li>
+    <li><a href="https://www.rosewoodhotels.com/" target="_blank">Rosewood Hotels</a></li>
+    <li><a href="https://www.cghearth.com/" target="_blank">CGH Earth Hotels</a></li>
+    <li><a href="https://www.sujanluxury.com/" target="_blank">SUJÁN Hotels</a></li>
+    <li><a href="https://www.sihotels.com/" target="_blank">Sterling Hotels & Resorts</a></li>
+    <li><a href="https://www.evolveback.com/" target="_blank">Evolve Back Resorts (Orange County)</a></li>
+    <li><a href="https://www.kumarakomlakeresort.in/" target="_blank">Kumarakom Lake Resort</a></li>
+    <li><a href="https://www.tamaran.com/" target="_blank">The Tamara Coorg</a></li>
+    <li><a href="https://www.neemranahotels.com/" target="_blank">Neemrana Hotels</a></li>
+    <li><a href="https://www.niramaayahotels.com/" target="_blank">Niraamaya Retreats</a></li>
+    <li><a href="https://www.vivantahotels.com/" target="_blank">Vivanta by Taj</a></li>
+    
+                </ul>
+            </li>
+            <li><a href="ISLANDS.html">Islands </a></li>
+        </ul>
+        </ul>
+        <div class="profile-container">
+            <button id="profileBtn">👤 <span id="profileName">User</span> ▼</button>
+            <div class="dropdown hidden" id="profileDropdown">
+                <p id="userEmail"></p>
+                <br>
+                <button id="logoutBtn" style="height: 1%;">Logout</button>
+            </div>
+        </div>
+        
+    </nav>
+   
+     <!-- Closed the <nav> tag properly -->
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+        const hotelsBtn = document.getElementById("hotelsBtn");
+        const hotelsDropdown = document.getElementById("hotelsDropdown");
+    
+        hotelsBtn.addEventListener("click", function (event) {
+            event.preventDefault();
+            hotelsDropdown.classList.toggle("show"); // Toggle visibility
+        });
+    
+        // Prevent closing when clicking inside dropdown
+        hotelsDropdown.addEventListener("click", function (event) {
+            event.stopPropagation();
+        });
+    
+        // Close dropdown when clicking outside
+        document.addEventListener("click", function (event) {
+            if (!hotelsBtn.contains(event.target) && !hotelsDropdown.contains(event.target)) {
+                hotelsDropdown.classList.remove("show");
+            }
+        });
+    });
+    
+            </script>
+          <script>
+            document.addEventListener("DOMContentLoaded", function () {
+    const profileBtn = document.getElementById("profileBtn");
+    const profileDropdown = document.getElementById("profileDropdown");
+    const logoutBtn = document.getElementById("logoutBtn");
+    const profileName = document.getElementById("profileName");
+    const userEmail = document.getElementById("userEmail");
+
+    let loggedInUser = localStorage.getItem("loggedInUser");
+
+    if (loggedInUser) {
+        try {
+            loggedInUser = JSON.parse(loggedInUser);
+            profileName.textContent = loggedInUser.name;
+            userEmail.textContent = loggedInUser.email;
+            logoutBtn.style.display = "inline-block";
+        } catch (error) {
+            console.error("Error parsing loggedInUser:", error);
+            localStorage.removeItem("loggedInUser");
+            profileName.textContent = "Guest";
+            userEmail.textContent = "";
+            logoutBtn.style.display = "none";
+        }
+    } else {
+        profileName.textContent = "Guest";
+        userEmail.textContent = "";
+        logoutBtn.style.display = "none";
+    }
+
+    profileBtn.addEventListener("click", function (event) {
+        event.stopPropagation();
+        profileDropdown.classList.toggle("hidden"); // Toggle visibility
+    });
+
+    // Click outside to close
+    document.addEventListener("click", function (event) {
+        if (!profileBtn.contains(event.target) && !profileDropdown.contains(event.target)) {
+            profileDropdown.classList.add("hidden");
+        }
+    });
+
+    logoutBtn.addEventListener("click", function () {
+        localStorage.removeItem("loggedInUser");
+        window.location.href = "tourism.html";
+    });
+});
+
+          </script>
+    <br><br>
+    <div class="header">
+        LUXURY HOTELS
+    </div>
+    <div class="content">
+        <h1>LUXURY HOTELS IN INDIA</h1>
+        <p>India, a mesmerising land, is known for surprising its guests with colourful treats.</p>
+
+            <p>Every traveller’s bucket list includes exploring the country’s unique cultures, rich historical landmarks, and breathtaking scenery. When it comes to hotels, India has a wide range of possibilities, including royal hotels, tented camps, and ultra-luxurious contemporary hotels.</p>
+            
+             
+            
+            <p>Amazing deals on the world’s most opulent hotels. Experience the grandeur of the world’s most luxurious hotels in India.  India is a vast country with a diverse culture and history. The motto of the hospitality industry is athithi devo bhava – the guest is like god and this concept lies at the core of the hospitality sector in India. If you’re looking for the greatest locations to stay for a special occasion, look no further.</p>
+            
+             
+            
+           <p> We’ve identified some of the greatest hotels in India that warrant a visit since you’re spoiled for choice here. Here are some of India’s greatest luxury hotels and places to stay, where you’ll get nothing but the best treatment.</p>
+      
+    </div>
+    <div class="gallery">
+        <img src="hotel 1.jpg" alt="Luxury Room">
+        <img src="hotel 2.jpeg" alt="Beautiful Outdoor View">
+        <img src="hotel 3.jpeg" alt="Traditional Dining Experience">
+    </div><br>
+    <div class="gallery">
+        <img src="hotel 4.jpg" alt="Luxury Room">
+        <img src="hotel 5.jpg" alt="Beautiful Outdoor View">
+        <img src="hotel 6.avif" alt="Traditional Dining Experience">
+    </div>
+    <center><h3 style="background-color: rgb(207, 68, 68);">LUXURY HOTELS</h3></center>
+    <div class="container2">
+      &emsp;&emsp;&emsp;&emsp;
+      <div class="hotel">
+          <a href="umaid-bhawan.html" target="_blank">
+              <img src="Umaid-Bhawan-circle.png" alt="Umaid Bhawan" width="300" height="200">
+              <p>Umaid Bhawan</p>
+          </a>
+      </div>&emsp;&emsp;
+      <div class="hotel">
+          <a href="stok-palace.html" target="_blank">
+              <img src="stok-place-Ladhak.png" alt="Stok Palace" width="300" height="200">
+              <p>Stok Palace</p>
+          </a>
+      </div>&emsp;&emsp;
+      <div class="hotel">
+          <a href="taj-lake-palace.html" target="_blank">
+              <img src="Taj-Lake-Palace.png" alt="Taj Lake Palace" width="300" height="200">
+              <p>Taj Lake Palace</p>
+          </a>
+      </div>&emsp;&emsp;
+      <div class="hotel">
+          <a href="carnoustie-ayurveda.html" target="_blank">
+              <img src="Carnoustie-Ayurveda-circle.png" alt="Carnoustie Ayurveda & Wellness Resort" width="300" height="200">
+              <p>Carnoustie Ayurveda & Wellness Resort</p>
+          </a>
+      </div>&emsp;&emsp;
+   </div>
+   <br><br>
+    <div class="footer">
+      
+        <p>India Travel - Your Virtual Passage to India</p>
+        <p>Vijayawada, India | <a href="mailto:info@indiatravel.com">info@indiatravel.com</a></p>
+       
+        <p>&copy; 2025 India Travel</p>
+      
+    </div>
+</body>
+</html>
+
+
+

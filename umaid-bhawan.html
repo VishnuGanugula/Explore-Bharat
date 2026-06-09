@@ -1,0 +1,327 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Umaid Bhawan Palace</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        .welcome-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            background-color: #f8f4ee;
+        }
+        .welcome-text {
+            max-width: 50%;
+            text-align: left;
+            padding: 20px;
+        }
+        .welcome-section1 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            background-color: #f8f4ee;
+        }
+        .welcome-text1 {
+            max-width: 100%;
+            text-align: left;
+            padding: 20px;
+        }
+        .welcome-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 40px;
+        }
+        .gallery img {
+            width: 30%;
+            border-radius: 10px;
+            background-color: antiquewhite;
+        }
+        .booking-section {
+            padding: 40px;
+            background-color: #eee;
+        }
+        .booking-button {
+            padding: 15px 30px;
+            font-size: 18px;
+            background-color: #d32f2f;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .carousel-container {
+            position: relative;
+            width: 100%;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+        }
+
+        .carousel-slide {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+            gap: 15px;
+        }
+
+        .carousel-item {
+            text-align: center;
+        }
+
+        .carousel-item img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            display: block;
+        }
+
+        .caption {
+            margin-top: 10px;
+            font-size: 16px;
+            color: #333;
+        }
+
+        .prev, .next {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            font-size: 18px;
+            border-radius: 50%;
+            z-index: 10;
+        }
+
+        .prev { left: 10px; }
+        .next { right: 10px; }
+        .prev:hover, .next:hover {
+            background: rgba(0, 0, 0, 0.8);
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container5 {
+          background-color: white;
+          padding: 30px;
+         border-radius: 8px;
+         box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+          width: 100%;
+          margin: 0 auto;
+          text-align: center;
+          }
+        .container52 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+        .section {
+            padding: 20px;
+            background:  antiquewhite;
+            border-left: 4px solid goldenrod;
+        }
+        .section h3 {
+            font-size: 20px;
+            color: #444;
+            margin-bottom: 10px;
+        }
+        .section ul {
+            list-style: none;
+            padding: 0;
+        }
+        .section ul li {
+            margin: 5px 0;
+            font-size: 16px;
+        }
+        .more {
+            color: goldenrod;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        </style>
+</head>
+<body>
+    <h1  style="color: #8b5e3c;">Umaid Bhawan Palace</h1>
+    <h2>JODHPUR’S LAST GREAT ROYAL PALACE</h2>
+        <!-- Welcome Section -->
+    <div class="welcome-section">
+        <div class="welcome-text">
+            <h1>Welcome to Umaid Bhawan Palace</h1>
+            <p>Gleaming in golden sandstone, the Umaid Bhawan Palace, Jodhpur sits high above the Blue City, amid 26 acres of gardens.
+             This heritage palace hotel in Jodhpur awaits your arrival for a truly regal sojourn. Even today, it remains an active royal residence with family members residing in their own wing. Each room and suite at Umaid Bhawan Palace features modern comforts and luxurious furnishings.</p>
+        </div>
+        <div class="welcome-image">
+            <img src="Umaid Bhawan Palace.jpg" alt="Welcome to Stok Palace Hotel">
+        </div>
+    </div>
+<br><br><br><div>
+    <!-- Image Gallery --><centre>
+        <h1>Highlights</h1>
+        <p>
+            A living palace hotel in Jodhpur with awe-inspiring architecture, boundless views, silken furnishings, and unparalleled service.  </p>
+    </div><br><br><br>
+    <div class="welcome-section1">
+           
+        <div class="container5">
+        <div class="carousel-container">
+        <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+        <div class="carousel-slide">
+            <div class="carousel-item">
+                <img src="remains a royal residence today.webp" alt="Image 1">
+                <div class="caption">Remains a Royal Residence Today</div>
+            </div>&emsp;&emsp;
+            <div class="carousel-item">
+                <img src="Among the worlds largest private homes.webp" alt="Image 2">
+                <div class="caption">Among the World's Largest Privates Homes</div>
+            </div>&emsp;&emsp;
+            <div class="carousel-item">
+                <img src="views of the blue city.webp" alt="Image 3">
+                <div class="caption">Views of the Blue City</div>
+            </div>&emsp;&emsp;
+            <div class="carousel-item">
+                <img src="subterraneean zodiac pool.webp" alt="Image 4">
+                <div class="caption">subterraneean Zodiac Pool</div>
+            </div>&emsp;&emsp;
+            <div class="carousel-item">
+                <img src="lobby surmounted by a 45m dome.webp" alt="Image 5">
+                <div class="caption">Lobby Surmounted by a 45m Dome
+                </div>
+            </div>
+            &emsp;&emsp;
+            <div class="carousel-item">
+                <img src="jwellness circle.webp" alt="Image 1">
+                <div class="caption">Jewllness Circle</div>
+            </div>&emsp;&emsp;
+            <div class="carousel-item">
+                <img src="time less wedding.webp" alt="Image 2">
+                <div class="caption">Time Less Wedding</div>
+            </div>&emsp;&emsp;
+            <div class="carousel-item">
+                <img src="rathore hall.webp" alt="Image 3">
+                <div class="caption">Rothore Hall</div>
+            </div>&emsp;&emsp;
+            <div class="carousel-item">
+                <img src="afternoon high tea.webp" alt="Image 4">
+                <div class="caption">After High Tea</div>
+            </div>&emsp;&emsp;
+            <div class="carousel-item">
+                <img src="historical bedroom suite.webp" alt="Image 5">
+                <div class="caption">Historical Bedroom Suite </div>
+            </div>
+        </div>
+        <button class="next" onclick="moveSlide(1)">&#10095;</button>
+    </div>
+</div>
+</div>
+</div>
+</centre>
+    <script>
+        let currentIndex = 0;
+        const slideContainer = document.querySelector(".carousel-slide");
+        const items = document.querySelectorAll(".carousel-item");
+        const totalItems = items.length;
+        const itemWidth = items[0].clientWidth + 15;
+
+        function moveSlide(direction) {
+            currentIndex += direction;
+
+            if (currentIndex < 0) {
+                currentIndex = totalItems - 1;
+            } else if (currentIndex >= totalItems) {
+                currentIndex = 0;
+            }
+
+            slideContainer.style.transform = `translateX(-${currentIndex * itemWidth}px)`;
+        }
+    </script>
+    <br><br><br>
+    <h2>FACILITIES</h2>
+    <div class="container52">
+        <div class="section">
+            <h3>HOTEL</h3>
+            <ul>
+                <li>Accessibility for differently-abled</li>
+                <li>Baby-sitter on premises</li>
+                <li>Car Rental</li>
+                <li>Concierge</li>
+                <li class="more">...more</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3>DINING</h3>
+            <ul>
+                <li>Risala (Fine-Dining Continental & Indian Restaurant)</li>
+                <li>Pillars (Multinational Cuisine)</li>
+                <li>Trophy Bar</li>
+                <li class="more">...more</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3>WELLNESS</h3>
+            <ul>
+                <li>Heated swimming pool</li>
+                <li>Indoor swimming pool</li>
+                <li>J Wellness Circle Spa</li>
+                <li>Outdoor swimming pool</li>
+                <li class="more">...more</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3>ROOMS</h3>
+            <ul>
+                <li>Butler service</li>
+                <li>Garden View, Mehrangarh Fort View, Pool View & City View</li>
+                <li>Interconnecting rooms (subject to availability)</li>
+                <li>Mini-Bar</li>
+                <li class="more">...more</li>
+            </ul>
+        </div>
+    </div>
+    <div class="booking-section">
+        <h2>Book Your Stay</h2>
+        <p>Reserve your room now and enjoy a luxurious experience at Stok Palace.</p><br><br>
+        <button class="booking-button" onclick="openBookingPortal()">Book Now</button>
+    </div>
+ 
+    <script>
+        function openBookingPortal() {
+            window.location.href = 'booking-portal.html';  // Replace with the actual URL of your booking portal
+        }
+    </script>
+
+
+
+</body>
+</html>
+

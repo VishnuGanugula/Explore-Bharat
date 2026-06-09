@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taj Lake Palace, Udaipur</title>
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .container {
+            width: 100%;
+            height: 100vh;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .slider {
+            width: 100%;
+            height: 100%;
+            position: relative;
+        }
+
+        .slider img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+        }
+        .welcome-section1 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            background-color: #f8f4ee;
+        }
+        .welcome-text1 {
+            max-width: 100%;
+            text-align: left;
+            padding: 20px;
+        }
+
+        .slider img.active {
+            opacity: 1;
+        }
+
+        .buttons {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            transform: translateY(-50%);
+            padding: 0 20px;
+        }
+
+        .button {
+            background: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            font-size: 24px;
+            border-radius: 50%;
+        }
+
+        .button:hover {
+            background: rgba(0, 0, 0, 0.8);
+        }
+
+        .info {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            text-align: center;
+            color: white;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .info h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .info p {
+            font-size: 18px;
+        }
+        .welcome-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            background-color: #f8f4ee;
+        }
+        .welcome-text {
+            max-width: 50%;
+            text-align: left;
+            padding: 20px;
+        }
+        .welcome-image img {
+            max-width: 50%;
+            height: auto;
+            border-radius: 10px;
+        }
+        .booking-section {
+            padding: 40px;
+            background-color: #eee;
+        }
+        .booking-button {
+            padding: 15px 30px;
+            font-size: 18px;
+            background-color: #d32f2f;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 40px;
+        }
+        .gallery img {
+            width: 30%;
+            border-radius: 10px;
+            background-color: antiquewhite;
+        }
+        .container52 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+        .section {
+            padding: 20px;
+            background:  antiquewhite;
+            border-left: 4px solid goldenrod;
+        }
+        .section h3 {
+            font-size: 20px;
+            color: #444;
+            margin-bottom: 10px;
+        }
+        .section ul {
+            list-style: none;
+            padding: 0;
+        }
+        .section ul li {
+            margin: 5px 0;
+            font-size: 16px;
+        }
+        .more {
+            color: goldenrod;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .container234 {
+    display: flex;
+    background-color: antiquewhite; ; /* Light grey background color */
+    padding: 10px; /* Add some padding around the container */
+  }
+  .container img {
+    margin: 5px;
+  }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="slider">
+            <img class="slide active" src="lake 1.webp" alt="Hotel Image">
+            <img class="slide" src="lake 2.webp" alt="Hotel Image">
+            <img class="slide" src="lake 3.webp" alt="Hotel Image">
+            <img class="slide" src="lake 4.webp" alt="Hotel Image">
+            <img class="slide" src="lake 5.webp" alt="Hotel Image">
+        </div>
+
+        <div class="buttons">
+            <button class="button" onclick="prevSlide()">◀</button>
+            <button class="button" onclick="nextSlide()">▶</button>
+        </div>
+
+        <div class="info">
+            <h1>Taj Lake Palace, Udaipur</h1>
+            <p>Experience royalty at this stunning luxury hotel.</p>
+        </div>
+    </div>
+    <div class="welcome-section">
+      <div class="welcome-text">
+          <h1>EXPERIENCE THE ROMANCE OF ARISTOCRACY</h1>
+          <p> Royalty meets fairy tale at the Taj Lake Palace Udaipur, seemingly poised to grace the waters of Lake Pichola. Here, every glance unveils breathtaking panoramas of the serene water expanse,
+             rolling hills, and the splendid city of Udaipur. Jag Niwas, a masterpiece conceived between 1743-1746 by Maharana Jagat Singh II, the illustrious 62nd custodian of the House of Mewar, 
+        once served as a summer haven for the Mewar Royal family. In 1963, under the discerning eye of Maharana is Maharana Bhagwat Singh Mewar of Udaipur, it was transformed into a heritage haven,
+      reflecting the epitome of lavish living. Meticulously resurrected to its former glory, it mirrors the unwavering commitment to excellence that characterises the Taj Lake Palace, Udaipur.
+     Indulge in this Mughal-inspired luxury hotel in Udaipur, which offers 65 luxurious rooms and 18 grand suites that have been meticulously restored to their original glory. 
+     Stay in chambers adorned with troves of silk, velvet, priceless rugs, and objets d'art, once graced by royalty. Set against an unmatched backdrop, our regal palace hotel
+    in Udaipur hosts elegant dining experiences open only to our resident guests. Sample authentic Rajasthani delicacies at Neel Kamal, savour European dishes at Bhairo or indulge in world cuisine at Jharokha.
+    Begin with signature cocktails at Amrit Sagar bar, then luxuriate at J Wellness Circle. Let our concierge arrange a tour of the city's iconic landmarks in a vintage car. Udaipur's serene lakes, elaborate palaces and resplendent gardens await your discovery. </p>
+      </div>
+      <div class="welcome-image">
+          <img src="lake 6.webp" alt="Welcome to Stok Palace Hotel">
+      </div>
+  </div><br><br>
+ <h2>Highlights</h2>
+<p>&emsp;&emsp;
+    &emsp;&emsp;
+    &emsp;
+    Embark on an enchanting journey into the legendary 
+    lifestyle of the esteemed Mewar royal family at this lavish hotel in Udaipur, perched elegantly over the serene waters of Lake Pichola.
+ </p><br>
+  <div class="container234">
+    &emsp;&emsp;&emsp;&emsp;&emsp;
+<img src="lake7.webp" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="lake8.webp" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="lake9.webp" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="lake 10.webp" alt="Photo 2" width="300" height="200"><br>
+</div>
+  <div class="container234">
+    &emsp;&emsp;&emsp;&emsp;&emsp;
+<img src="lake11.webp" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="lake12.webp" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="lake13.webp" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="lake14.webp" alt="Photo 2" width="300" height="200"><br>
+</div><br>
+  <h2>FACILITIES</h2>
+ 
+ <div class="container52">
+        <div class="section">
+            <h3>HOTEL</h3>
+            <ul>
+                <li>Accessibility for differently-abled</li>
+                <li>Baby-sitter on premises</li>
+                <li>Car Rental</li>
+                <li>Concierge</li>
+                <li class="more">...more</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3>DINING</h3>
+            <ul>
+                <li>Neel Kamal (Fine-Dining Rajasthani, Indian Restaurant)</li>
+                    <li> Amrit Sagar (Stylish Bar)</li>
+                <li>Bhairo (Fine-Dining European Restaurant)</li>
+                <li>Jharokha (24-hour Multi-Cuisine Restaurant)</li>
+                <li class="more">...more</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3>WELLNESS</h3>
+            <ul>
+                <li>Heated swimming pool</li>
+                <li> State-of-the-art fitness centre</li>
+                <li>J Wellness Circle Spa</li>
+                <li>Outdoor swimming pool</li>
+                <li class="more">...more</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h3>ROOMS</h3>
+            <ul>
+                <li>Butler service</li>
+                <li>Garden View, Mehrangarh Fort View, Pool View & City View</li>
+                <li>Interconnecting rooms (subject to availability)</li>
+                <li>Mini-Bar</li>
+                <li class="more">...more</li>
+            </ul>
+        </div>
+    </div>
+    <div class="booking-section">
+        <h2>Book Your Stay</h2>
+        <center>
+        <p>Reserve your room now and enjoy a luxurious experience at Stok Palace.</p><br><br>
+        <button class="booking-button" onclick="openBookingPortal()">Book Now</button></center>
+    </div>
+<script>
+    function openBookingPortal() {
+        window.location.href = 'booking-portal.html';  // Replace with the actual URL of your booking portal
+    }
+</script>
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        let currentIndex = 0;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.remove('active');
+                if (i === index) {
+                    slide.classList.add('active');
+                }
+            });
+        }
+
+        function nextSlide() {
+            currentIndex = (currentIndex + 1) % slides.length;
+            showSlide(currentIndex);
+        }
+
+        function prevSlide() {
+            currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+            showSlide(currentIndex);
+        }
+
+        // Auto Slide Every 5 Seconds
+        setInterval(nextSlide, 5000);
+    </script>
+
+</div>
+</body>
+</html>

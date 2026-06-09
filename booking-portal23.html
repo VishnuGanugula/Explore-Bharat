@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Tourism Booking</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f5f5f5;
+        }
+        .form-container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 80%;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .container {
+            display: flex;
+            background: white;
+            width: 120%;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .image-section {
+            width: 40%;
+            background: url('https://i.pinimg.com/originals/27/62/8e/27628eb26e7e3509341a71695358d31b.jpg') no-repeat center center/cover;
+        }
+        .form-section {
+            width: 60%;
+            padding: 20px;
+        }
+        h2 {
+            text-align: center;
+        }
+        .form-group {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .full-width {
+            display: block;
+            width: 100%;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            background: #c9a852;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #a88a40;
+        }
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body><center>
+    <div class="container">
+        <div class="image-section"></div>
+        <div class="form-container" id="formContainer">
+            <h2>Submit Your Query</h2>
+            <form id="tourismBookingForm">
+                <div class="form-group">
+                    <label>Date From</label>
+                    <input type="date" required>
+                    <label>Date To</label>
+                    <input type="date" required>
+                </div>
+                <div class="form-group">
+                    <label>No. of Travellers</label>
+                    <input type="number" required>
+                    <label>Child Name (If Any)</label>
+                    <input type="text">
+                    <label>Child Age</label>
+                    <input type="number">
+                </div>
+                <div class="form-group full-width">
+                    <label for="destination">Select Destination</label>
+                    <select id="destination" name="destination" required>
+                        <option value="agra">destination</option>
+                        <option value="agra">Agra - Taj Mahal</option>
+                        <option value="jaipur">Jaipur - Pink City</option>
+                        <option value="kerala">Kerala - Backwaters</option>
+                        <option value="goa">Goa - Beaches</option>
+                        <option value="kashmir">Kashmir - Paradise on Earth</option>
+                        <option value="delhi">Delhi - Historical Monuments</option>
+                        <option value="mumbai">Mumbai - Gateway of India</option>
+                        <option value="varanasi">Varanasi - Ghats</option>
+                        <option value="hampi">Hampi - Ruins</option>
+                        <option value="khajuraho">Khajuraho - Temples</option>
+                        <option value="rishikesh">Rishikesh - Yoga Capital</option>
+                        <option value="ooty">Ooty - Hill Station</option>
+                        <option value="shimla">Shimla - Queen of Hills</option>
+                        <option value="manali">Manali - Snowy Retreat</option>
+                        <option value="darjeeling">Darjeeling - Tea Gardens</option>
+                        <option value="kanyakumari">Kanyakumari - Southern Tip</option>
+                        <option value="amritsar">Amritsar - Golden Temple</option>
+                        <option value="mysore">Mysore - Palaces</option>
+                        <option value="udaipur">Udaipur - City of Lakes</option>
+                        <option value="jaisalmer">Jaisalmer - Golden City</option>
+                        <option value="rann">Rann of Kutch - White Desert</option>
+                        <option value="sundarbans">Sundarbans - Mangrove Forest</option>
+                        <option value="andaman">Andaman - Pristine Beaches</option>
+                        <option value="coorg">Coorg - Scotland of India</option>
+                        <option value="leh">Leh - Adventure Paradise</option>
+                        <option value="spiti">Spiti Valley - Cold Desert</option>
+                        <option value="matheran">Matheran - Eco-Tourism</option>
+                        <option value="kodaikanal">Kodaikanal - Princess of Hills</option>
+                        <option value="chikmagalur">Chikmagalur - Coffee Land</option>
+                        <option value="sikkim">Sikkim - Tranquil Retreat</option>
+                        <option value="puducherry">Puducherry - French Colony</option>
+                        <option value="nainital">Nainital - Lake District</option>
+                        <option value="bhopal">Bhopal - Lakes & Heritage</option>
+                        <option value="bhubaneshwar">Bhubaneshwar - Temple City</option>
+                        <option value="chennai">Chennai - Marina Beach</option>
+                        <option value="hyderabad">Hyderabad - City of Pearls</option>
+                        <option value="bengaluru">Bengaluru - Silicon Valley</option>
+                        <option value="gangtok">Gangtok - Himalayan Beauty</option>
+                        <option value="madurai">Madurai - Meenakshi Temple</option>
+                        <option value="rameswaram">Rameswaram - Spiritual Town</option>
+                    </select>
+                </div>
+                <h3>Personal Details</h3>
+                <div class="form-group">
+                    <label>First Name</label>
+                    <input type="text" required>
+                    <label>Last Name</label>
+                    <input type="text" required>
+                </div>
+                <div class="form-group">
+                    <label>Email ID</label>
+                    <input type="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="(+91) Enter Phone no" required> 
+                </div>
+                <div class="form-group full-width">
+                    <label>Remarks</label>
+                    <input type="text">
+                </div>
+                <button type="submit">Submit Query</button>
+            </form>
+        </div>
+    </div>
+    <center>
+    <div class="form-container hidden" id="successMessage">
+        <h2>Booking Successful!</h2>
+        <p class="success-message">Thank you for booking your tour with us.</p>
+        <p>We will contact you soon with more details. If you need further assistance, feel free to <a href="mailto:support@indiantourism.com">contact us</a>.</p>
+    </div>
+    </center>
+    <script>
+        document.getElementById("tourismBookingForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+            document.getElementById("formContainer").classList.add("hidden");
+            document.getElementById("successMessage").classList.remove("hidden");
+        });
+    </script>
+    </center>
+</body>
+</html>

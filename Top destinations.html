@@ -1,0 +1,485 @@
+<html>
+    <head>
+        <title> Explore Bharat </title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Photo to the Side</title>
+        <link rel="stylesheet" href="styles.css">
+        <style>
+             .header {
+            background: url('https://www.thrillophilia.com/blog/wp-content/uploads/2015/02/Khajuraho--1024x577.jpg') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 200px 20px;
+            font-size: 36px;
+            
+            font-weight: bold;
+        }
+        .logo1 {
+    display: flex;
+    align-items: center;
+}
+
+.logo1 img {
+  float: center;
+    height: 100px;
+    width: 140px;
+    margin-right: 10px;
+}
+
+.logo1 span {
+    font-size: 24px;
+    font-weight: bold;
+    color: #e63946; /* Red color for the text */
+}
+
+        </style>
+    </head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="LOGO BHARAT.jpg" alt="India Travel Logo">
+            <div class="logo-text">
+                <span>Explore Bharat</span><br>
+                <span class="tagline">Your Virtual Passage to India...</span>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="tourism.html">Home</a></li>
+            <li><a href="Top destinations.html">Destinations</a></li>
+            <li><a href="Luxury trains.html">Luxury Trains</a></li>
+            <li><a href="Luxury Hotels.html">Luxury Hotels</a></li>
+            <li><a href="ISLANDS.html">Islands</a></li>
+        </ul>
+        <div class="profile-container">
+            <button id="profileBtn">👤 <span id="profileName">User</span> ▼</button>
+            <div class="dropdown hidden" id="profileDropdown">
+                <p id="userEmail"></p>
+                <button id="logoutBtn">Logout</button>
+            </div>
+        </div>
+    </nav>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const profileBtn = document.getElementById("profileBtn");
+            const profileDropdown = document.getElementById("profileDropdown");
+            const logoutBtn = document.getElementById("logoutBtn");
+            const profileName = document.getElementById("profileName");
+            const userEmail = document.getElementById("userEmail");
+    
+            let loggedInUser = localStorage.getItem("loggedInUser");
+    
+            if (loggedInUser) {
+                try {
+                    loggedInUser = JSON.parse(loggedInUser);
+                    profileName.textContent = loggedInUser.name;
+                    userEmail.textContent = loggedInUser.email;
+                    logoutBtn.style.display = "inline-block";
+                } catch (error) {
+                    console.error("Error parsing loggedInUser:", error);
+                    localStorage.removeItem("loggedInUser");
+                    profileName.textContent = "Guest";
+                    userEmail.textContent = "";
+                    logoutBtn.style.display = "none";
+                }
+            } else {
+                profileName.textContent = "Guest";
+                userEmail.textContent = "";
+                logoutBtn.style.display = "none";
+            }
+    
+            profileBtn.addEventListener("click", function (event) {
+                profileDropdown.classList.toggle("hidden");
+                event.stopPropagation();
+            });
+    
+            document.addEventListener("click", function (event) {
+                if (!profileBtn.contains(event.target) && !profileDropdown.contains(event.target)) {
+                    profileDropdown.classList.add("hidden");
+                }
+            });
+    
+            logoutBtn.addEventListener("click", function () {
+                localStorage.removeItem("loggedInUser");
+                window.location.href = "tourism.html";
+            });
+        });
+    </script>
+    <br><br>
+    <div class="header">
+        TOP DESTINATIONS IN INDIA
+    </div>
+<center><h3 style="background-color: rgb(210, 85, 85);">TOP DESTINATIONS IN INDIA</h3></center>
+<br><br>
+<center>
+    <div class="container1">
+        &emsp;&emsp;
+         <img src="Khajuraho.jpg" alt="Khajuraho" class="clickable-img" 
+         data-title="Khajuraho, Madhya Pradesh"
+         data-description=" *Khajuraho, located in **Madhya Pradesh, India, is a UNESCO World Heritage Site famous for its **stunning temples adorned with intricate carvings and sculptures. Built between the **9th and 12th centuries by the Chandela dynasty, these temples are renowned for their **artistic brilliance, erotic sculptures, and spiritual symbolism*.  
+
+         ### *Key Attractions of Khajuraho*  
+         1. *Western Group of Temples* – The most well-preserved and famous temples, including:  
+            - *Kandariya Mahadeva Temple* – The largest and most ornate temple, dedicated to Lord Shiva.  
+            - *Lakshmana Temple* – Known for its elaborate carvings depicting gods, goddesses, and mythical creatures.  
+            - *Vishwanath Temple* – Dedicated to Lord Shiva, featuring magnificent sculptures.  
+         2. *Eastern Group of Temples* – Includes Jain temples like *Parshvanatha Temple, Adinatha Temple, and **Ghantai Temple*.  
+         3. *Southern Group of Temples* – Includes *Dulhadev Temple and Chaturbhuj Temple*, known for their unique architectural styles.  
+         4. *Khajuraho Dance Festival* – A grand annual event where classical Indian dance performances are held against the backdrop of the temples.  
+         5. *Sound & Light Show* – A mesmerizing evening show that narrates the history of Khajuraho.  
+         6. *Raneh Falls & Panna National Park* – Nearby natural attractions offering wildlife safaris and scenic landscapes.  
+         
+         ### *Why Visit Khajuraho?*  
+         - A *blend of spirituality, history, and fine craftsmanship, showcasing **India’s rich cultural heritage*.  
+         - A unique destination with *sensual yet artistic sculptures, symbolizing the balance between **earthly desires and divine enlightenment*.  
+         - A *peaceful, offbeat destination*, ideal for history lovers, art enthusiasts, and cultural explorers.  
+         
+         With its *breathtaking temples, historical significance, and artistic marvels, Khajuraho is a **must-visit* for those who appreciate *ancient Indian architecture and heritage*. ">&emsp;
+         <img src="garh.jpg" alt="Tirumala Tirupati" class="clickable-img"  
+         data-title="Tirumala Tirupati, Andhra Pradesh"
+         data-description="*Tirumala Tirupati, located in **Andhra Pradesh, India, is one of the most **sacred pilgrimage sites in Hinduism, attracting millions of devotees every year. It is home to the **Sri Venkateswara Temple, dedicated to **Lord Venkateswara (Balaji), an incarnation of Lord Vishnu*.  
+
+         ### *Key Attractions of Tirumala Tirupati*  
+         1. *Sri Venkateswara Temple (Tirumala Temple)* – One of the *richest and holiest temples in the world, known for its **Dravidian architecture, gold-plated gopuram, and divine energy*.  
+         2. *Sri Padmavathi Temple* – Located in *Tiruchanur, this temple is dedicated to **Goddess Padmavathi, the consort of Lord Venkateswara*.  
+         3. *Akasa Ganga* – A sacred waterfall where *priests collect water for temple rituals*.  
+         4. *Swami Pushkarini* – A holy tank near the main temple, where pilgrims take a dip before darshan.  
+         5. *Silathoranam* – A rare natural rock arch believed to be associated with Lord Venkateswara’s divine presence.  
+         6. *Kapila Theertham* – A beautiful waterfall and Shiva temple at the foothills of Tirumala.  
+         7. *Sri Venkateswara Zoological Park* – One of the largest zoos in Asia, known for its rich biodiversity.  
+         
+         ### *Special Rituals & Offerings*  
+         - *Hair Tonsuring* – Devotees offer their hair as a symbol of surrender and gratitude.  
+         - *Laddu Prasadam* – The world-famous *Tirupati Laddu* is offered as prasadam to devotees.  
+         - *Suprabhatam Seva* – The early morning ritual to wake up the deity with sacred hymns.  
+         
+         ### *Why Visit Tirumala Tirupati?*  
+         - Considered the *Vaikuntha (heaven) on Earth, the temple is believed to fulfill devotees’ **wishes and prayers*.  
+         - A blend of *spirituality, devotion, and tradition*, offering a deeply moving experience.  
+         - The pilgrimage includes *trekking routes, spiritual rituals, and breathtaking hill views*.  
+         
+         With its *divine atmosphere, rich history, and spiritual significance, **Tirumala Tirupati* is a *must-visit for devotees and seekers of peace and blessings*.">&emsp;
+         <img src="Varanasi.jpg" alt="Varanasi" class="clickable-img"  
+         data-title="Varanasi, Uttar Pradesh"
+         data-description="*Varanasi, also known as **Kashi* or *Banaras, is one of the **oldest living cities in the world* and a major spiritual center of *India. Located on the banks of the **River Ganges in Uttar Pradesh, Varanasi is considered the **holiest city in Hinduism* and attracts pilgrims, saints, and tourists from all over the world.  
+
+         ### *Key Attractions of Varanasi*  
+         1. *Kashi Vishwanath Temple* – One of the *twelve Jyotirlingas of Lord Shiva*, this temple is the spiritual heart of the city.  
+         2. *Ganga Aarti at Dashashwamedh Ghat* – A mesmerizing evening ritual where priests perform *a grand aarti (prayer ceremony) with lamps and chants*.  
+         3. *Assi Ghat* – A sacred ghat where pilgrims take a holy dip before offering prayers to Lord Shiva.  
+         4. *Manikarnika Ghat* – The *main cremation ghat, symbolizing the **cycle of life and death* in Hindu beliefs.  
+         5. *Sarnath* – A major Buddhist pilgrimage site where *Gautama Buddha delivered his first sermon*.  
+         6. *Banaras Hindu University (BHU)* – A prestigious institution with the *Bharat Kala Bhavan Museum*, showcasing ancient sculptures and paintings.  
+         7. *Ramnagar Fort* – A beautiful 18th-century fort and palace on the eastern bank of the Ganges.  
+         8. *Tulsi Manas Temple* – A temple dedicated to Lord Rama, where the *Ramcharitmanas* was written by poet *Tulsidas*.  
+         
+         ### *Cultural & Spiritual Significance*  
+         - Varanasi is known as *Moksha Dham,* where Hindus believe dying in the city ensures *salvation (moksha)*.  
+         - It is a major center for *learning, music, and Ayurveda*, home to famous classical musicians and scholars.  
+         - The *narrow lanes, vibrant bazaars, and delicious street food (like kachori, chaat, and Banarasi paan)* add to the city's charm.  
+         
+         ### *Why Visit Varanasi?*  
+         - *A spiritual and cultural experience like no other, offering deep insights into **Indian traditions and beliefs*.  
+         - The *Ganges River, ancient temples, and ghats* create a magical atmosphere filled with devotion and mysticism.  
+         - A place where *life, death, and eternity* are intertwined in the *most profound way*.  
+         
+         With its *timeless aura, sacred rituals, and rich heritage, **Varanasi* is truly the *spiritual heart of India* and a must-visit for seekers of *peace, knowledge, and enlightenment*.">&emsp;
+         <img src="Jaisalmer.jpg" alt="Jaisalmer" class="clickable-img"
+         data-title="Jaisalmer, Rajasthan"
+         data-description=" *Jaisalmer, often called the **Golden City of India,* is a stunning desert city in *Rajasthan, famous for its **golden sandstone architecture, magnificent forts, and vast sand dunes. Located near the **Thar Desert, Jaisalmer offers a unique blend of **history, culture, and adventure*.  
+
+         ### *Key Attractions of Jaisalmer*  
+         1. *Jaisalmer Fort (Sonar Quila)* – A UNESCO World Heritage Site, this *massive golden sandstone fort* is one of the few *living forts* in the world, with people still residing inside its walls.  
+         2. *Patwon Ki Haveli* – A stunning haveli (mansion) with intricate *Rajput and Mughal architecture*, showcasing detailed carvings and mirror work.  
+         3. *Sam Sand Dunes* – A perfect spot for *camel safaris, jeep rides, and camping under the starlit sky*, offering an unforgettable desert experience.  
+         4. *Gadisar Lake* – A peaceful artificial lake surrounded by temples and ghats, ideal for boating and sunset views.  
+         5. *Kuldhara Village* – A mysterious abandoned village with legends of an ancient curse.  
+         6. *Nathmal Ki Haveli & Salim Singh Ki Haveli* – Beautifully designed mansions reflecting the rich architectural heritage of Jaisalmer.  
+         7. *Jain Temples* – A group of *intricately carved temples* inside Jaisalmer Fort, built between the *12th and 16th centuries*.  
+         8. *Bada Bagh* – A collection of royal cenotaphs (chhatris) offering a scenic view at sunrise and sunset.  
+         
+         ### *Cultural & Adventure Experiences*  
+         - *Camel Safari & Desert Camping* – Enjoy a ride through the *golden dunes* and stay in *luxury tents with cultural performances*.  
+         - *Jaisalmer Desert Festival* – A vibrant annual festival featuring *folk music, dance, turban-tying competitions, and camel races*.  
+         - *Rajasthani Cuisine* – Try delicious local dishes like *Dal Baati Churma, Ker Sangri, and Gatte ki Sabzi*.  
+         
+         ### *Why Visit Jaisalmer?*  
+         - A perfect destination to *experience the charm of Rajasthan’s royal past* and the *serenity of the desert*.  
+         - A mix of *history, adventure, and cultural richness, making it an **ideal place for travelers, photographers, and history lovers*.  
+         - The *golden hues of the city against the backdrop of the Thar Desert* create a truly magical experience.  
+         
+         With its *majestic forts, desert landscapes, and timeless heritage, **Jaisalmer* is a must-visit for those seeking an *authentic and unforgettable Rajasthani experience*.">&emsp;
+         <img src="Nubra-Valley.jpg" alt="Nubra  Valley" class="clickable-img"  
+data-title="Nubra Valley Historical region of Ladakh"
+data-description="*Nubra Valley, located in the **Ladakh region of India, is a breathtaking high-altitude valley known for its **stunning landscapes, sand dunes, monasteries, and the confluence of the Shyok and Nubra rivers. Situated at an altitude of **over 10,000 feet (3,048 meters), Nubra Valley offers a unique combination of **lush green villages, rugged mountains, and cold deserts*.  
+
+### *Key Attractions of Nubra Valley*  
+1. *Diskit Monastery* – The largest and oldest monastery in Nubra, home to a *106-foot-tall Maitreya Buddha statue* offering panoramic views of the valley.  
+2. *Hunder Sand Dunes* – A cold desert featuring *rolling white sand dunes, where visitors can enjoy **Bactrian camel rides*.  
+3. *Turtuk Village* – A picturesque village near the *India-Pakistan border, rich in **Baltistani culture* and apricot orchards.  
+4. *Pangong Lake Extension (Shyok Route)* – A scenic drive connecting *Nubra Valley to Pangong Tso*, offering breathtaking views.  
+5. *Sumur & Samstanling Monastery* – A peaceful village with a beautiful *Buddhist monastery and stunning landscapes*.  
+6. *Yarab Tso Lake* – A hidden, sacred lake known as the *Lake of Wishes*, offering a serene atmosphere.  
+7. *Panamik Hot Springs* – Natural hot water springs believed to have *medicinal properties*, located near the Siachen Glacier.  
+8. *Khardung La Pass* – One of the *highest motorable roads in the world (18,380 feet)*, offering stunning views of the Himalayas.  
+
+### *Why Visit Nubra Valley?*  
+- A rare combination of *snow-capped mountains, sand dunes, rivers, and monasteries* in one place.  
+- Offers an *offbeat and peaceful experience*, away from the tourist crowds.  
+- A paradise for *photographers, adventure lovers, and nature enthusiasts*.  
+
+With its *diverse landscapes, spiritual aura, and unique cultural blend, **Nubra Valley* is a must-visit destination for anyone exploring *Ladakh*.">&emsp;
+<img src="Leh.jpg" alt="Leh " class="clickable-img"
+data-title="Leh is a city in Indian Union Territory of Ladakh"
+data-description="Leh, the capital of Ladakh, is a mesmerizing town known for its stunning landscapes, ancient monasteries,
+ and rich Tibetan-Buddhist culture. Nestled at an altitude of 11,562 feet (3,524 meters),
+  it is surrounded by the snow-capped Himalayas and offers breathtaking views of the Indus River Valley.
+Historically, Leh was a crucial stop on the Silk Route, connecting India, Tibet, and Central Asia.
+ Today, it is famous for landmarks like the Leh Palace, a 17th-century royal residence offering panoramic views of the town,
+  and the Shanti Stupa, a white-domed Buddhist stupa known for its spiritual significance. The town is also home to beautiful monasteries such as Thiksey, Hemis, and Spituk.
+Leh is a hub for adventure enthusiasts, offering trekking, river rafting on the Zanskar River, and high-altitude biking. It serves as the gateway to Nubra Valley,
+ Pangong Lake, and Tso Moriri Lake. The town has a vibrant local market selling handicrafts, Pashmina shawls, Tibetan jewelry, and souvenirs.
+Accessible by road via the Manali-Leh Highway and Srinagar-Leh Highway, as well as by air through Kushok Bakula Rimpochee Airport,
+ Leh is a must-visit destination for those seeking a mix of adventure, spirituality, and breathtaking natural beauty.">
+    <br>
+    </div>
+    <div class="container1">
+        &emsp;&emsp;
+         <img src="Pangong-Tso.jpg" alt="Varanasi" class="clickable-img"  
+         data-title="Pangong Tso - Soda lake in the Himalayas,Ladakh"
+         data-description="*Pangong Tso, also known as **Pangong Lake, is one of the most stunning and iconic lakes in **Ladakh, India. Located at an altitude of **14,270 feet (4,350 meters), this high-altitude saline lake stretches **134 km, with **about 60% of it lying in Tibet (China)* and the rest in India.  
+
+         The lake is famous for its *changing colors, shifting between shades of **blue, green, and turquoise* depending on the time of day and weather. Surrounded by *rugged mountains and barren landscapes*, Pangong Tso offers a surreal beauty that attracts travelers, photographers, and adventure seekers.  
+         
+         Pangong gained international fame after being featured in the Bollywood movie *3 Idiots*, making the *3 Idiots Point* a popular tourist attraction. Visitors can enjoy *camping by the lakeside, stargazing, and photography. However, since the lake is close to the **India-China border, a special **Inner Line Permit (ILP)* is required for Indian tourists, while *foreigners need a Protected Area Permit (PAP)*.  
+         
+         Accessible via the *challenging Chang La Pass (17,590 feet),* Pangong Tso is a must-visit destination for those exploring Ladakh, offering an unforgettable experience of *pristine natural beauty and serenity*.">&emsp;
+         <img src="Mahabalipuram.jpg" alt="Jaisalmer" class="clickable-img"
+         data-title="Mamallapuram, Tamil Nadu"
+         data-description="*Mahabalipuram, also known as **Mamallapuram, is a historic coastal town in **Tamil Nadu, India, renowned for its **stunning rock-cut temples, ancient sculptures, and rich cultural heritage. Located about **60 km from Chennai, it was a major seaport and a flourishing center of art and architecture during the **Pallava dynasty (7th-9th century AD).*  
+
+         ### *Key Attractions of Mahabalipuram*  
+         1. *Shore Temple* – A UNESCO World Heritage Site, this *granite temple* stands by the Bay of Bengal and is dedicated to *Lord Shiva and Vishnu*.  
+         2. *Pancha Rathas* – Five monolithic rock-cut temples, each shaped like a chariot, showcasing *Dravidian architectural brilliance*.  
+         3. *Arjuna’s Penance* – A massive *rock relief carving*, depicting scenes from the Mahabharata and Hindu mythology.  
+         4. *Krishna’s Butterball* – A giant, naturally balanced rock that defies gravity.  
+         5. *Mahabalipuram Beach* – A serene coastal stretch, perfect for *relaxation, photography, and water sports*.  
+         
+         Mahabalipuram is also famous for its *stone sculptures, annual dance festival, and delicious seafood. With a blend of **history, spirituality, and scenic beauty*, it is a must-visit destination for history lovers and travelers alike.">&emsp;
+         <img src="Alleppey.jpg" alt="Varanasi" class="clickable-img"  
+         data-title="Alappuzha, Kerala"
+         data-description="*Alleppey, officially known as **Alappuzha, is a picturesque town in **Kerala, India, often called the **Venice of the East.* It is famous for its *serene backwaters, lush greenery, houseboat cruises, and tranquil beaches.*  
+
+         ### *Key Attractions of Alleppey*  
+         1. *Backwaters & Houseboat Cruises* – Alleppey is best known for its *scenic backwaters, where visitors can enjoy a stay in **traditional houseboats (Kettuvallams)* that float through coconut-lined canals and serene lakes.  
+         2. *Alleppey Beach* – A beautiful, less-crowded beach ideal for *relaxation, sunsets, and water activities. The **Alleppey Lighthouse* offers stunning coastal views.  
+         3. *Vembanad Lake* – The longest lake in India, known for *bird watching, boating, and the famous Nehru Trophy Boat Race (held in August).*  
+         4. *Marari Beach* – A peaceful beach known for its *pristine sands, swaying palms, and calm waters.*  
+         5. *Ambalappuzha Sree Krishna Temple* – A famous Hindu temple known for its *ancient architecture and the sweet delicacy ‘Palpayasam’ (rice pudding).*  
+         
+         Alleppey is also famous for *Ayurvedic wellness retreats, delicious seafood, and the traditional Kerala Sadya (feast).* With its *serene landscapes, cultural richness, and laid-back vibe,* Alleppey is a perfect destination for nature lovers, honeymooners, and travelers seeking a peaceful escape.">&emsp;
+         <img src="Periyar-National-Park.jpg" alt="Jaisalmer" class="clickable-img"
+         data-title=" Idukki and Pathanamthitta, Kerala"
+         data-description="*Periyar National Park, located in **Thekkady, Kerala, is one of India's most famous **wildlife sanctuaries and tiger reserves. Spread over **925 sq km, it is known for its **dense evergreen forests, diverse wildlife, and the scenic Periyar Lake*.  
+
+         ### *Key Attractions of Periyar National Park*  
+         1. *Periyar Lake* – A beautiful artificial lake at the heart of the park, offering *boat safaris* to spot wildlife such as *elephants, deer, and bison*.  
+         2. *Wildlife & Birds* – Home to *Royal Bengal Tigers, Asiatic Elephants, Indian Gaurs, Leopards, and over 260 bird species*, including the Malabar Grey Hornbill.  
+         3. *Jeep Safaris & Nature Walks* – Explore the deep forests through *trekking trails, bamboo rafting, and night safaris*.  
+         4. *Spice Plantations* – Thekkady is famous for *cardamom, pepper, and coffee plantations*, offering guided tours for visitors.  
+         5. *Mangala Devi Temple* – An ancient temple inside the reserve, accessible only once a year during a special festival.  
+         
+         Periyar National Park is a paradise for *wildlife enthusiasts, nature lovers, and adventure seekers, offering a **perfect blend of wilderness, scenic beauty, and cultural heritage*.">&emsp;
+         <img src="Pelling.jpg" alt="Varanasi" class="clickable-img"  
+         data-title="Pelling, Sikkim"
+         data-description="*Pelling, a charming hill town in **West Sikkim, India, is famous for its **breathtaking views of Mount Kanchenjunga, ancient monasteries, and natural beauty.* Located at an altitude of *7,200 feet (2,200 meters)*, it is a peaceful destination ideal for nature lovers and adventure seekers.  
+
+         ### *Key Attractions of Pelling*  
+         1. *Pemayangtse Monastery* – One of the oldest and most significant monasteries in Sikkim, known for its intricate Buddhist artwork.  
+         2. *Rabdentse Ruins* – The remnants of Sikkim’s second capital, offering stunning views of the Himalayas.  
+         3. *Khecheopalri Lake* – A sacred, wish-fulfilling lake surrounded by dense forests.  
+         4. *Kanchenjunga Waterfalls* – A majestic waterfall that is a must-visit for nature enthusiasts.  
+         5. *Sky Walk & Chenrezig Statue* – India’s first glass skywalk with breathtaking views of the Chenrezig statue and the valley below.  
+         6. *Singshore Bridge* – The second-highest suspension bridge in Asia, perfect for adventure lovers.  
+         
+         Pelling also offers *trekking, birdwatching, and cultural experiences* with local Lepcha and Bhutia communities. With its *serene landscapes, spiritual sites, and adventure options,* Pelling is a perfect getaway for those looking to explore the beauty of Sikkim.">&emsp;
+         <img src="Mumbai.jpg" alt="Jaisalmer" class="clickable-img"
+         data-title="Mumbai, Maharashtra"
+         data-description="*Mumbai, the capital of **Maharashtra, is India's **financial, entertainment, and cultural hub. Known as the **City of Dreams,* it is the country's most populous metropolis, famous for its *iconic landmarks, Bollywood industry, historic architecture, and vibrant street life*.  
+
+         ### *Key Attractions of Mumbai*  
+         1. *Gateway of India* – A historic arch built in 1924, symbolizing Mumbai’s colonial past.  
+         2. *Marine Drive* – A scenic promenade along the Arabian Sea, often called the *Queen’s Necklace* when lit up at night.  
+         3. *Chhatrapati Shivaji Maharaj Terminus (CST)* – A UNESCO-listed railway station showcasing stunning Victorian-Gothic architecture.  
+         4. *Elephanta Caves* – Ancient rock-cut caves on Elephanta Island, dedicated to Lord Shiva.  
+         5. *Bandra-Worli Sea Link* – An engineering marvel offering breathtaking views of the Mumbai skyline.  
+         6. *Juhu & Chowpatty Beach* – Famous for street food like *pav bhaji, vada pav, and bhel puri*.  
+         7. *Siddhivinayak Temple & Haji Ali Dargah* – Important religious sites attracting thousands of devotees.  
+         8. *Bollywood & Film City* – Mumbai is the heart of the Indian film industry, offering Bollywood tours for movie lovers.  
+         
+         Mumbai is also known for its *bustling nightlife, luxury shopping, vibrant street markets, and thriving corporate sector.* With its *blend of modernity and heritage, glamour and chaos*, Mumbai is an unforgettable experience for every traveler.">
+    </div>
+
+<div class="container1">  
+    &emsp;&emsp;
+<img src="Goa.jpg" alt="Goa" class="clickable-img" 
+         data-title="Goa, India"
+         data-description="A coastal paradise famous for its beaches, nightlife, and Portuguese heritage.
+         *Goa, India's smallest state, is a tropical paradise known for its **pristine beaches, vibrant nightlife, Portuguese heritage, and water sports. Located on the **west coast of India, Goa attracts tourists from all over the world with its **laid-back vibe, scenic beauty, and cultural richness*.  
+
+### *Key Attractions of Goa*  
+1. *Beaches* – Famous beaches include *Baga, Calangute, Anjuna, Vagator (North Goa)* for parties and water sports, and *Palolem, Colva, Agonda (South Goa)* for peace and relaxation.  
+2. *Fort Aguada & Chapora Fort* – Historic forts offering stunning views of the Arabian Sea.  
+3. *Basilica of Bom Jesus* – A UNESCO-listed church housing the remains of St. Francis Xavier.  
+4. *Dudhsagar Waterfalls* – A breathtaking four-tiered waterfall on the Goa-Karnataka border.  
+5. *Water Sports* – Parasailing, jet skiing, scuba diving, and banana boat rides are popular activities.  
+6. *Casinos & Nightlife* – Goa has a thriving party scene with *beach clubs, casinos, and night markets*.  
+7. *Spice Plantations* – Experience Goa’s rich spice heritage with guided plantation tours.  
+
+Goa is also known for its *delicious seafood, vibrant festivals (like Carnival and Sunburn), and Indo-Portuguese architecture. Whether you're seeking **adventure, relaxation, or culture, Goa offers a **perfect mix of fun and tranquility*.">&emsp;
+<img src="hydrabad.png" alt="Jaisalmer" class="clickable-img"
+         data-title="Hydrabad, Telangana"
+         data-description="*Hyderabad, the capital of **Telangana, is a city that blends **rich history, royal heritage, modern technology, and vibrant culture. Known as the **City of Pearls* and the *IT Hub of India, Hyderabad is famous for its **historical monuments, delicious cuisine, and bustling markets*.  
+
+         ### *Key Attractions of Hyderabad*  
+         1. *Charminar* – The iconic 16th-century monument and mosque, symbolizing the city’s rich history.  
+         2. *Golconda Fort* – A grand fort known for its *acoustic engineering, light & sound show, and historical significance*.  
+         3. *Hussain Sagar Lake* – A scenic lake with the *Buddha statue* at its center, perfect for boating and evening strolls.  
+         4. *Ramoji Film City* – One of the *world’s largest film studio complexes*, offering exciting movie-themed tours.  
+         5. *Salar Jung Museum* – A treasure house of *art, artifacts, and rare collections* from around the world.  
+         6. *Chowmahalla Palace* – A magnificent palace showcasing the grandeur of the *Nizams of Hyderabad*.  
+         7. *Birla Mandir & Mecca Masjid* – Significant religious sites attracting thousands of devotees.  
+         8. *Hitech City & Cyberabad* – The IT hub of India, home to global tech giants and startups.  
+         
+         ### *Famous Food in Hyderabad*  
+         - *Hyderabadi Biryani* – The city’s most famous dish, known for its rich aroma and flavors.  
+         - *Haleem, Irani Chai, Osmania Biscuits, and Qubani ka Meetha* – Local delicacies loved by food enthusiasts.  
+         
+         Hyderabad is a city of *royal charm and modern dynamism, offering a unique mix of **history, technology, and culinary delights*. Whether you’re a history buff, foodie, or tech enthusiast, Hyderabad has something for everyone!">&emsp;
+         <img src="orccha.jpg" alt="Varanasi" class="clickable-img"  
+         data-title="Orchha, Madhya Pradesh"
+         data-description="*Orchha, a hidden gem in **Madhya Pradesh, India, is a town rich in **history, architecture, and natural beauty. Founded in the **16th century by Rudra Pratap Singh, Orchha served as the capital of the **Bundela Rajput dynasty* and is famous for its *grand palaces, temples, and cenotaphs (chhatris)* along the *Betwa River*.  
+
+         ### *Key Attractions of Orchha*  
+         1. *Orchha Fort Complex* – A stunning fort housing:  
+            - *Jahangir Mahal* – Built to honor Mughal Emperor Jahangir, featuring *Rajput-Mughal architecture*.  
+            - *Raja Mahal* – Known for its *intricate murals and royal chambers*.  
+            - *Sheesh Mahal* – Once a palace, now a heritage hotel.  
+         2. *Chaturbhuj Temple* – A grand temple dedicated to *Lord Vishnu*, offering breathtaking views of the town.  
+         3. *Ram Raja Temple* – The only temple in India where *Lord Rama is worshipped as a king*.  
+         4. *Cenotaphs (Chhatris)* – Beautiful riverside memorials of Orchha’s rulers, best viewed during sunset.  
+         5. *Betwa River & Wildlife* – Perfect for *boating, river rafting, and birdwatching* in the nearby *Orchha Wildlife Sanctuary*.  
+         6. *Laxmi Narayan Temple* – Famous for its unique *blend of fort and temple architecture*, with stunning paintings inside.  
+         
+         ### *Why Visit Orchha?*  
+         - A *peaceful, less-crowded* alternative to India’s popular heritage sites.  
+         - A mix of *history, spirituality, and adventure*, ideal for photographers and history lovers.  
+         - Part of the *UNESCO World Heritage Ram Van Gaman Path*, adding to its cultural significance.  
+         
+         With its *majestic palaces, spiritual aura, and scenic riverbanks, Orchha offers a **royal and serene escape* into India’s glorious past.">&emsp;
+         <img src="kochi.png" alt="Jaisalmer" class="clickable-img"
+         data-title="Kochi, Kerala"
+         data-description="*Kochi, also known as **Cochin, is a vibrant port city in **Kerala, India, blending **colonial history, modern culture, and scenic coastal beauty. Known as the **Queen of the Arabian Sea,* Kochi has been a major trade center for *spices, tea, and seafood* for centuries.  
+
+         ### *Key Attractions of Kochi*  
+         1. *Fort Kochi* – A historic neighborhood with *European-style streets, colonial buildings, and charming cafés*.  
+         2. *Chinese Fishing Nets* – Iconic fishing nets introduced by Chinese traders in the 14th century, offering a scenic view at sunset.  
+         3. *Mattancherry Palace (Dutch Palace)* – A museum showcasing *Kerala’s royal heritage, murals, and artifacts*.  
+         4. *Jew Town & Paradesi Synagogue* – A historic area reflecting *Jewish influence*, featuring antique shops and a 16th-century synagogue.  
+         5. *St. Francis Church* – India’s oldest European church, where *Vasco da Gama was originally buried*.  
+         6. *Marine Drive* – A beautiful promenade offering stunning views of the backwaters and the Kochi skyline.  
+         7. *Cherai Beach* – A clean and peaceful beach, perfect for relaxation and dolphin spotting.  
+         8. *Bolgatty Island & Willingdon Island* – Scenic spots with luxury resorts, golf courses, and naval bases.  
+         
+         ### *Why Visit Kochi?*  
+         - A *cultural melting pot, influenced by **Portuguese, Dutch, British, and Arabian traders*.  
+         - A gateway to *Kerala’s backwaters, with easy access to **Alleppey and Kumarakom*.  
+         - Famous for *Kathakali performances, traditional Ayurvedic treatments, and delicious seafood*.  
+         
+         With its *colonial charm, coastal beauty, and modern vibrancy, Kochi offers a **perfect mix of history, relaxation, and adventure*, making it a must-visit destination in Kerala.">&emsp;
+         <img src="Kalimpong.jpg" alt="Varanasi" class="clickable-img"  
+         data-title="Kalimpong, Madhya Pradesh"
+         data-description="*Kalimpong, a charming hill station in **West Bengal, India, is known for its **breathtaking Himalayan views, Buddhist monasteries, and colonial-era architecture. Located at an altitude of **4,100 feet (1,250 meters)*, it offers a peaceful retreat away from the bustling cities.  
+
+         ### *Key Attractions of Kalimpong*  
+         1. *Deolo Hill* – The highest point in Kalimpong, offering *panoramic views of Kanchenjunga, Teesta River, and lush valleys*.  
+         2. *Durpin Monastery (Zang Dhok Palri Phodang)* – A beautiful Buddhist monastery housing rare Tibetan scriptures.  
+         3. *Morgan House* – A colonial-era British bungalow, now a heritage hotel surrounded by greenery.  
+         4. *Cactus Nursery* – One of Asia’s best nurseries, showcasing a vast collection of exotic cacti and orchids.  
+         5. *Mangal Dham Temple* – A beautiful Hindu temple dedicated to Lord Krishna.  
+         6. *Kalimpong Science Centre* – A fun and educational spot for science enthusiasts.  
+         7. *Tharpa Choling Monastery* – One of the oldest monasteries, offering a serene atmosphere for meditation.  
+         8. *Teesta River Rafting* – A thrilling adventure activity for water sports lovers.  
+         
+         ### *Why Visit Kalimpong?*  
+         - A *peaceful alternative* to Darjeeling, with fewer crowds and a relaxed atmosphere.  
+         - A mix of *Tibetan, British, and Nepali influences*, reflected in its culture, architecture, and cuisine.  
+         - Famous for its *handmade woolen items, local handicrafts, and delicious Kalimpong cheese*.  
+         
+         With its *breathtaking landscapes, rich history, and spiritual charm, Kalimpong is a **hidden gem of the Himalayas, perfect for travelers seeking **nature, adventure, and tranquility*.">&emsp;
+         <img src="Mandawa.jpg" alt="Jaisalmer" class="clickable-img"
+         data-title="Mandawa, Maharashtra"
+         data-description="*Mandawa, a small town in **Rajasthan, India, is famous for its **magnificent havelis (mansions), fresco paintings, and royal heritage. Located in the **Shekhawati region, Mandawa is often called an **open-air art gallery* because of its beautifully painted buildings that reflect the grandeur of Rajasthan’s past.  
+
+         ### *Key Attractions of Mandawa*  
+         1. *Mandawa Fort* – A *17th-century fort* with stunning *Rajput architecture, intricate mirror work, and grand courtyards. Now a **heritage hotel*, it offers breathtaking views of the town.  
+         2. *Havelis of Mandawa* – The town is filled with richly decorated havelis featuring *frescoes, murals, and intricate carvings*. Some famous havelis include:  
+            - *Jhunjhunwala Haveli* – Known for its vibrant paintings and mirror work.  
+            - *Murmuria Haveli* – Features unique European-style paintings and a portrait of Jawaharlal Nehru.  
+            - *Goenka Double Haveli* – A stunning mansion with intricate artwork and twin facades.  
+         3. *Shekhawati Frescoes* – The region is famous for its *detailed paintings* depicting scenes from *mythology, history, and daily life*.  
+         4. *Local Bazaars* – Perfect for shopping *traditional Rajasthani handicrafts, textiles, and antiques*.  
+         5. *Cultural Experiences* – Visitors can enjoy *folk music, puppet shows, and traditional Rajasthani cuisine* in the heritage hotels and resorts.  
+         
+         ### *Why Visit Mandawa?*  
+         - A *perfect destination for history lovers and art enthusiasts, showcasing the grandeur of Rajasthan’s **merchant era*.  
+         - A *peaceful, less-commercialized* alternative to Jaipur, ideal for exploring Rajasthan’s heritage.  
+         - A key stop on the *Shekhawati heritage circuit*, famous for its stunning murals and royal charm.  
+         
+         With its *timeless architecture, vibrant art, and royal ambiance, Mandawa offers a glimpse into **Rajasthan’s glorious past, making it a **must-visit* for travelers seeking history and culture.">
+    </div>
+   
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <h2 id="modal-title"></h2>
+        <img id="modal-image" src="" alt="Image">
+        <p id="modal-description"></p>
+    </div>
+</div>
+</center>
+<br><br>
+    <div class="footer">
+      
+        <p>India Travel - Your Virtual Passage to India</p>
+        <p>Vijayawada, India | <a href="mailto:info@indiatravel.com">info@indiatravel.com</a></p>
+        <p>&copy; 2025 India Travel</p>
+      
+    </div>
+<script>
+    // JavaScript to handle modal pop-up
+    document.querySelectorAll(".clickable-img").forEach(img => {
+        img.addEventListener("click", function () {
+            document.getElementById("modal-title").textContent = this.getAttribute("data-title");
+            document.getElementById("modal-description").innerHTML = this.getAttribute("data-description").replace(/\n/g, '<br>');
+            document.getElementById("modal-image").src = this.src;
+            document.getElementById("modal").style.display = "block";
+        });
+    });
+
+    // Close modal when clicking the close button
+    document.querySelector(".close-btn").addEventListener("click", function () {
+        document.getElementById("modal").style.display = "none";
+    });
+
+    // Close modal when clicking outside of the modal content
+    window.onclick = function(event) {
+        if (event.target == document.getElementById("modal")) {
+            document.getElementById("modal").style.display = "none";
+        }
+    }
+</script>
+
+</body>
+</html>
+

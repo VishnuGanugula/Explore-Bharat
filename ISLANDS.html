@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Islands </title>
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        .welcome-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            background-color: #f8f4ee;
+        }
+        .welcome-text {
+            max-width: 50%;
+            text-align: left;
+            padding: 20px;
+            
+        }
+        .welcome-image12 img {
+            max-width: 800%;
+            height: auto;
+            border-radius: 10px;
+            float: right; 
+        }
+        .welcome-image img {
+            max-width: 80%;
+            height: auto;
+            border-radius: 10px;
+            float: right; 
+        }
+
+        .container {
+            width: 100%;
+            height: 100vh;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .slider {
+            width: 100%;
+            height: 100%;
+            position: relative;
+        }
+
+        .slider img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+        }
+        
+
+        .slider img.active {
+            opacity: 1;
+        }
+
+        .buttons {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            transform: translateY(-50%);
+            padding: 0 20px;
+        }
+
+        .button {
+            background: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            font-size: 24px;
+            border-radius: 50%;
+        }
+
+        .button:hover {
+            background: rgba(0, 0, 0, 0.8);
+        }
+
+        .info {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            text-align: center;
+            color: white;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .info h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .info p {
+            font-size: 18px;
+        }
+       
+        
+        .booking-section {
+            padding: 40px;
+            background-color:#eee;
+        }
+        .booking-button {
+            padding: 15px 30px;
+            font-size: 18px;
+            background-color: #d32f2f;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+           
+        }
+        .container456 {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 50px 20px;
+            flex-wrap: wrap;
+            background-color:  antiquewhite;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+            width: 320px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 15px;
+        }
+        .container7 {
+    display: flex;
+    background-color: antiquewhite; ; /* Light grey background color */
+    padding: 10px; /* Add some padding around the container */
+  }
+  .container img {
+    margin: 5px;
+  }
+   /* Basic styles for modal popup */
+   #modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    position: relative;
+    background-color: #fff;
+    padding: 20px;
+    max-width: 90%;
+    max-height: 80%;
+    overflow-y: auto;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 25px;
+    color: black;
+    cursor: pointer;
+}
+/* NAVBAR STYLING */
+/* General Styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar Styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #004080; /* Dark Blue */
+  padding: 15px 30px;
+  color: white;
+}
+
+/* Logo Section */
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 100px;
+  height: 100px;
+  border-radius: 100%;
+  margin-right: 10px;
+}
+
+.logo-text {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.tagline {
+  font-size: 12px;
+  color: #ddd;
+}
+
+/* Navigation Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li {
+  display: inline-block;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffcc00; /* Gold on Hover */
+}
+
+/* Profile Section */
+.profile-container {
+  position: relative;
+}
+
+#profileBtn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+#profileBtn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Dropdown Styling */
+.dropdown {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  background: white;
+  color: black;
+  width: 200px;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+  display: none; /* Initially hidden */
+}
+
+.dropdown p {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+#logoutBtn {
+  width: 100%;
+  padding: 8px;
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#logoutBtn:hover {
+  background: #cc0000;
+}
+
+/* Show dropdown when active */
+.dropdown.hidden {
+  display: none;
+}
+
+.dropdown:not(.hidden) {
+  display: block;
+}
+
+/* Responsive Design */
+@media (max-width: 800px) {
+  .navbar {
+      flex-direction: column;
+      text-align: center;
+  }
+
+  .nav-links {
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 10px;
+  }
+}
+.container2 {
+         display: flex;
+         background-color:rgb(253, 254, 254); /* Light grey background color */
+         padding: 10px; /* Add some padding around the container */
+         width: 1390px;
+        }
+
+        .footer {
+            background: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .footer a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        .footer .social-icons {
+            margin-top: 10px;
+        }
+        .footer .social-icons img {
+            width: 30px;
+            margin: 0 5px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="LOGO BHARAT.jpg" alt="India Travel Logo">
+            <div class="logo-text">
+                <span>Explore Bharat</span><br>
+                <span class="tagline">Your Virtual Passage to India...</span>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="tourism.html">Home</a></li>
+            <li><a href="Top destinations.html">Destinations</a></li>
+            <li><a href="Luxury trains.html">Luxury Trains</a></li>
+            <li><a href="Luxury Hotels.html">Luxury Hotels</a></li>
+            <li><a href="ISLANDS.html">Islands</a></li>
+        </ul>
+        <div class="profile-container">
+            <button id="profileBtn">👤 <span id="profileName">User</span> ▼</button>
+            <div class="dropdown hidden" id="profileDropdown">
+                <p id="userEmail"></p>
+                <button id="logoutBtn">Logout</button>
+            </div>
+        </div>
+    </nav>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const profileBtn = document.getElementById("profileBtn");
+            const profileDropdown = document.getElementById("profileDropdown");
+            const logoutBtn = document.getElementById("logoutBtn");
+            const profileName = document.getElementById("profileName");
+            const userEmail = document.getElementById("userEmail");
+    
+            let loggedInUser = localStorage.getItem("loggedInUser");
+    
+            if (loggedInUser) {
+                try {
+                    loggedInUser = JSON.parse(loggedInUser);
+                    profileName.textContent = loggedInUser.name;
+                    userEmail.textContent = loggedInUser.email;
+                    logoutBtn.style.display = "inline-block";
+                } catch (error) {
+                    console.error("Error parsing loggedInUser:", error);
+                    localStorage.removeItem("loggedInUser");
+                    profileName.textContent = "Guest";
+                    userEmail.textContent = "";
+                    logoutBtn.style.display = "none";
+                }
+            } else {
+                profileName.textContent = "Guest";
+                userEmail.textContent = "";
+                logoutBtn.style.display = "none";
+            }
+    
+            profileBtn.addEventListener("click", function (event) {
+                profileDropdown.classList.toggle("hidden");
+                event.stopPropagation();
+            });
+    
+            document.addEventListener("click", function (event) {
+                if (!profileBtn.contains(event.target) && !profileDropdown.contains(event.target)) {
+                    profileDropdown.classList.add("hidden");
+                }
+            });
+    
+            logoutBtn.addEventListener("click", function () {
+                localStorage.removeItem("loggedInUser");
+                window.location.href = "tourism.html";
+            });
+        });
+    </script>
+    <br><br>
+    <div class="container">
+        <div class="slider">
+            <img class="slide active" src="island1.png" alt="Hotel Image">
+            <img class="slide" src="island2.jpeg" alt="Hotel Image">
+            <img class="slide" src="island3.cms" alt="Hotel Image">
+            <img class="slide" src="island4.jpeg" alt="Hotel Image">
+            
+        </div>
+
+        <div class="buttons">
+            <button class="button" onclick="prevSlide()">◀</button>
+            <button class="button" onclick="nextSlide()">▶</button>
+        </div>
+
+        <div class="info">
+            <h1>The Island Odyssey  </h1>
+            
+            <p>India’s Hidden Treasures.</p>
+        </div>
+    </div>
+    <br><br>
+    
+        <centre><h1>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+            Enchanting Islands</h1><br><br></centre>
+          <center><p>&emsp;&emsp;
+            India is home to a diverse range of islands, each offering unique landscapes, culture, and history. 
+            The Andaman and Nicobar Islands in the Bay of Bengal are known for their crystal-clear waters, rich marine life, 
+            and colonial history, while the Lakshadweep Islands in the Arabian Sea are a paradise of coral atolls and lagoons.
+             Majuli, the world's largest river island, sits in Assam’s Brahmaputra River, rich in Assamese culture and monasteries.
+              Diu and Divar Island bring a Portuguese touch to India's island beauty, whereas St. Mary’s Island in Karnataka showcases 
+              rare basalt rock formations. From tropical beaches to serene backwaters, India's islands are hidden treasures
+               waiting to be explored! 🌴🏝️✨
+          </p><br><br></center>
+        <centre>
+            <div class="welcome-section"><center>
+                <div class="welcome-text">
+                    <h1>Welcome to Andaman and Nicobar Islands</h1>
+                    <center><p>The Andaman and Nicobar Islands, a breathtaking archipelago in the Bay of Bengal, are known for their pristine beaches, 
+                        turquoise waters, and lush tropical forests. Home to Radhanagar Beach, one of Asia’s most beautiful beaches,
+                         and the mystical limestone caves of Baratang, these islands offer a paradise for nature lovers and adventure seekers.
+                          The capital, Port Blair, holds historical significance with the infamous Cellular Jail, a symbol of India's freedom struggle. 
+                          The islands are also rich in marine biodiversity, making them a haven for scuba diving, snorkeling, and coral reef explorations. 
+                          With untouched beauty and indigenous cultures, the Andaman and Nicobar Islands are a dream destination for those seeking tranquility
+                           and adventure alike. 🌊🏝️</p></center>
+                </div></center>
+                <div class="welcome-image">
+                    <img src="Andaman.webp" alt="Welcome to Stok Palace Hotel">
+                </div>
+            </div>
+        <br><br>
+    <div class="container456">
+    <center><h1> Destination of Andaman and Nicobar Islands</h1></center>
+   
+ <div class="container456">
+    <div class="card">
+        <img src="andaman 1.webp" alt="Punag Pool Villa"  class="clickable-img" 
+        data-title="Port Blair"
+         data-description="Visitor Information
+         Famous for: Freedom struggle, History, Nature.
+         Major Attraction: Cellular jail.
+         Nearby Islands: Ross and Viper Islands.
+         Ideal Visit Time: 1 day.
+         About Port Blair
+         The capital of Andaman and Nicobar Islands, Port Blair is poignant reminder of the many sacrifices of freedom fighters. The Cellular jail here is perhaps one of the most infamous remnants of India’s struggle for independence. The main motive of the establishment of this prison was solitary confinement of the prisoners. The wings were built in a manner that the face of each cell only saw the back of the cell opposite to it. Many freedom fighters were incarcerated in this prison colony including Veer Savarkar and Batukeshwar Dutt. Port Blair is also a gateway to other tourist attractions in Andaman and Nicobar Islands, due to its accessibility from the mainland. Ferries operate mainly from Port Blair to other islands.
+
+         Places to Visit
+         
+         Cellular Jail
+         Wandoor &amp; Mahatma Gandhi Marine National Park
+         Japanese Bunkers
+         Chatham Saw Mill
+         Corbyn’s Cove
+         Chidiya Tapu
+         Samudrika Marine Museum
+         North Bay Island
+         Jolly Buoy Island
+         Mount Harriet
+         Anthropological Museum
+         Sippighat Agricultural Farm">
+        <div class="card-content">
+            <h3>Port Blair</h3>
+       
+            
+        </div>
+    </div>&emsp;
+
+    <div class="card">
+        <img src="andaman 2.jpg" alt="Semantha Pool Villa"  class="clickable-img" 
+        data-title="Havelock Islands"
+        data-description="Visitor Information
+
+        Famous for: Beaches.
+        Major Attraction: Radhanagar beach.
+        Nearby Islands: Neil and Baratang.
+        Ideal Visit Time: 1 day.
+        About Havelock Islands
+        
+        Havelock islands is home to Radhanagar beach, one of the most popular beaches in India and also awarded the best beach in Asia by TIME magazine in 2004. The beach is situated around a distance of 12 kilometers from the Havelock islands and is a must visit site. The waters are sparkling blue and devoid of any wave action. There are a huge number of activities that one can do like scuba diving, snorkeling, boating, fishing etc. The beach is especially popular for couples as it is almost vacant and the serene environment adds to the romance. One can also enjoy elephant rides here. The best way to enjoy the beauty of the beach is to take a camera and go on a long stroll and click photographs amidst the white sands and the blue waters, the sunset at this beach is a marvel to behold.
+        
+        Places to Visit
+        
+        Radhanagar Beach
+        Elephant Beach
+        Kalapathar Beach
+        Vijaynagar Beach">
+        <div class="card-content">
+            <h3>Havelock islands</h3>
+            
+            
+        </div>
+    </div>&emsp;
+
+    <div class="card">
+        <img src="andaman 3.jpg" alt="Zukra Pool Villa" class="clickable-img"
+        data-title="Baratang Island"
+        data-description="Visitor Information
+
+        Famous for: Jarawa tribe, Caves.
+        Major Attractions: Limestone Caves and Mud Volcanoes.
+        Nearby Places: Havelock Island, Rangat.
+        Ideal Visit Time: Half day.
+        About Baratang Island
+        
+        The Baratang Island are a must visit site for all the people who are planning their itinerary for the Andaman and nicobar islands. The boat ride is covered with a canopy of the forest which is also a home to the indigenous ‘Jarwa’ tribe. However one needs to be careful of the sea crocodiles and should not go near the water. The Limestone caves here will immediately gather your attention as the erosion have formed some unique shapes. The company of an experienced guide will make the trip more enjoyable as you might get to know some interesting facts about the local tribes and the history of these caves.
+        
+        Places to Visit
+        
+        Limestone Caves
+        Mud Volcano
+        Parrot Island
+        Baludera Beach" >
+        <div class="card-content">
+            <h3>Baratang Island</h3>
+            
+            
+        </div>
+    </div>
+</div>
+<div class="container456">
+    <div class="card">
+        <img src="andaman 4.jpg" alt="Punag Pool Villa"  class="clickable-img"
+        data-title="The Great Nicobar Island "
+        data-description="Visitor Information
+
+        Famous for: Ecological hotspot, Wildlife, Nature.
+        Major Attraction: Great Nicobar Biosphere Reserve, Indira Point.
+        Nearby Island: Little Andaman.
+        Ideal Visit Time: 1 day or less
+        About The Great Nicobar Island
+        
+        The largest of the Nicobar Islands in India, the great nicobar island covers an area of 1,045 sq kilometers. The island is however sparsely populated with a population of around 10,000. The area was severely affected by the 2004 tsunami in the Indian ocean resulting in many deaths and was cut off from the outside world for a couple of days. Nevertheless, the great Nicobar island is known widely for its rainforest that houses a diverse wildlife, and is also a part of the World biosphere reserve.The island also contains the indigenous tribe called ‘Shompen’ which is one of the oldest tribes in the world. Wildlife photographers can also visit the Campbell bay which is home to a number of unique fauna including includes Crab-eating macaque, giant robber crab, megapode, and Nicobar pigeon.
+        
+        Places to Visit
+        
+        Great Nicobar Biosphere Reserve
+        Indira Point
+        Campbell Bay
+        Tourist places in Andaman and Nicobar Islands are famous for their relaxing and quaint beaches, a rich reserve of unique flora and fauna. Although it is a tough task to contain all the places you can visit in these island paradise but we have a made a humble attempt to mention the places which we considered are of prime importance and should find a place in every tour itinerary.">
+        <div class="card-content">
+            <h3>The Great Nicobar Island</h3>
+        </div>
+    </div>&emsp;
+
+    <div class="card">
+        <img src="andaman 5.jpeg" alt="Semantha Pool Villa"  class="clickable-img"
+        data-title=" Ross Island"
+        data-description=" Visitor Information
+
+        Famous for: Penal colony, Colonial ruins.
+        Major Attraction: Indian Penal Colony.
+        Nearby Places: Port Blair, Viper Island.
+        Ideal Visit Time: Half day or less.
+        About Ross Island
+        
+        Ross islands are famous for the ruins of Penal colony that precedes the cellular jail or the Kaala paani. The jail was formerly used to incarcerate political prisoners and we can still see the ruins of the gallows at this island. The jail had many notable political prisoners from India’s struggle to independence. The island also has ruins of British’s opulent colonial past in the form a bakery, bungalows etc. The place no matter how notorious it was during the colonial period is a picturesque location which is one of the most important tourist destinations in the Andaman and Nicobar Islands.
+        
+        Places to Visit
+        
+        Ross Island Penal Colony
+        British Colony Ruins.
+        Japanese bunkers
+        Barren Island
+        Forest Department Museum" >
+        <div class="card-content">
+            <h3> Ross Island</h3>
+           
+        </div>
+    </div>&emsp;
+
+    <div class="card">
+        <img src="andaman 6.jpeg" alt="Zukra Pool Villa"  class="clickable-img"
+        data-title="Neil Island"
+        data-description="Visitor Information
+
+        Famous for: Corals, Adventure Sports, Beaches.
+        Major Attractions: Bharatpur Beach and Laxmanpur Beach.
+        Nearby Places: South Andaman, Havelock Island.
+        Ideal Visit Time: 6 hours.
+        About Neil Island
+        
+        Neil island is famous for its coral reefs and white shores. The best time to visit its beaches is during mornings and evenings. The morning time is especially good for the people who would like to go snorkeling and enjoy the view of the coral reefs located here. Because of the beauty of the reefs located here, Neil islands are often termed as the coral capital of Andaman. Do not worry if you’re not much of a snorkeling enthusiast, you can enjoy the beach simply by carrying a hammock and a book and enjoy the calm and cool sea breeze and indulge yourself. There are a number of benches for strollers to rest their feet and local vendors who sell coconut water.
+        
+        Places to Visit
+        
+        Bharatpur Beach
+        Sitapur Beach
+        Lakshmanpur Beach
+        Natural Bridge" >
+        <div class="card-content">
+            <h3>Neil Island</h3>
+            
+            
+        </div>
+    </div>
+    
+</div>
+    </div>
+
+   
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <h2 id="modal-title"></h2>
+        <img id="modal-image" src="" alt="Image">
+        <p id="modal-description"></p>
+    </div>
+</div>
+<br><br><br>
+ 
+
+<centre><h1>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+    Beauty of Islands</h1><br><br></centre>
+  <center><p>&emsp;&emsp;
+    India’s smallest Union Territory, are a stunning cluster of 36 coral atolls and reef islands in the Arabian Sea. 
+    Known for their pristine white-sand beaches, turquoise lagoons, and vibrant marine life, these islands are a paradise for snorkelers and divers. 
+    Only a few islands, like Agatti, Bangaram, and Kavaratti, are open to tourists, preserving their untouched beauty. 
+    Rich in coconut groves and coral ecosystems, Lakshadweep offers a tranquil escape, far from the mainland’s hustle. 
+    Its clear waters and abundant sea life make it a dream destination for nature lovers and adventure seekers alike. 🌊🏝️🐠
+  </p><br><br></center>
+<centre>
+
+<div class="welcome-section"><center>
+    <div class="welcome-text">
+        <h1>Welcome to Lakshadweep Islands</h1>
+        <center><p>One of India’s smallest union territories, Lakshadweep is a cluster of islands and a fascinating tourist spot for many coast lovers worldwide. It is an archipelago of 36 islands, and each one of them has something unique to offer. When it comes to places to visit in Lakshadweep, one will end up with a long list. The islands have a lot to offer – from clean beaches and well-managed resorts to abundant greenery and peaceful vibes. The highlight is, however, the numerous water sports and diving activities you can indulge in.🌊🏝️</p></center>
+    </div></center>
+    <div class="welcome-image12">
+        <img src="dweep.jpeg" alt="Welcome to Stok Palace Hotel">
+    </div>
+</div>
+<br><br>
+<div class="container456">
+<center><h1> Destinations of Lakshadweep Islands</h1></center>
+
+<div class="container456">
+<div class="card">
+<img src="dweep 1.webp" alt="Punag Pool Villa"  class="clickable-img" 
+data-title="klapeni"
+data-description="This island is a popular ship trip from Kerala. Since there are no privately run resorts here, booking your accommodation beforehand is essential. The highlights here are the food and fresh catch. The lack of foreign tourist permits makes this a slightly unpopular choice. But this works to your advantage if you seek secluded regions and the most serene Lakshadweep tourist places. On your travel to Lakshadweep, do not miss out on adding this gem to your itinerary, as you may have immense fun here, like nowhere else.
+
+Location: Kalpeni, Lakshadweep 
+Time required: 2 days
+Entry fee: No entry fee
+Things To Do: Take a relaxing walk on the beaches, relish seafood
+Ideal For: Families and friends">
+<div class="card-content">
+<h3> Kalpeni Island: Take A Relaxing Stroll </h3>
+
+
+</div>
+</div>&emsp;
+
+<div class="card">
+<img src="dweep 2.webp" alt="Semantha Pool Villa"  class="clickable-img" 
+data-title="Minicoy Island"
+data-description="The island, also called Miliku, is one of the most prominent parts of the Lakshadweep islands. The island is the central hub for all plans to Lakshadeep or its sister islands. It is locked on the southwest side of the archipelago, sprinkled with many great attractions. It is great for Lakshadweep sightseeing, with an awe-striking lighthouse and many white-sand beaches. So, if you are looking for a captivating place to go sightseeing in Lakshadweep, Minicoy Island is a must-visit.
+
+Location: Lakshadweep
+Time required: 2 days
+Entry fee: No entry fee
+Things To Do: Boat rides, Hiking, Food
+Ideal For: families and friends">
+<div class="card-content">
+<h3>Minicoy Island: Go For A Boat Ride</h3>
+
+
+</div>
+</div>&emsp;
+
+<div class="card">
+<img src="dweep 3.webp" alt="Zukra Pool Villa" class="clickable-img"
+data-title="Kadmat Islands"
+data-description="Another popular Lakshadweep tourist place is Kadmat Island. This coral island has vibrant marine life. It is scarcely populated and makes for a great quiet getaway. Since it is rich in marine life, the primary source of income here is fishing; it’s also a great spot to try some of the locally cooked catch. This island is famous for snorkelling and deep-sea diving.
+
+Location: Lakshadweep 
+Time required: 2 days 
+Entry fee: No entry fee
+Things To Do: Suba, Snorkeling, kayaking, marine life
+Ideal For: Adventure" >
+<div class="card-content">
+<h3>Kadmat Island: Relish Delicious Local Food</h3>
+
+
+</div>
+</div>
+</div>
+<div class="container456">
+<div class="card">
+<img src="dweep 4.webp" alt="Punag Pool Villa"  class="clickable-img"
+data-title=" Kavaratti Islands "
+data-description=" The white sand and beautiful sunsets make this island one of the best places to see in Lakshadweep. This peaceful lagoon has a surprising amount of greenery and plantations. Kavaratti is the ideal getaway for nature lovers. The city attracts hundreds of foreign tourists who sit back and enjoy the scenery each year. Kavaratti Island is among the marvellous places in Lakshadweep due to its serene aura and euphoric vibe.
+
+Location: Kavaratti 
+Time required: 2 days
+Entry fee: No entry fee
+Things To Do: Nature walks, Take a relaxing walk on the beaches
+Ideal For: Families, Solo Travellers">
+<div class="card-content">
+<h3> Kavaratti Island: Witness Mesmerizing Sunsets</h3>
+</div>
+</div>&emsp;
+
+<div class="card">
+<img src="dweep 5.webp" alt="Semantha Pool Villa"  class="clickable-img"
+data-title=" Marine Museum"
+data-description=" This is where one can witness some of the wealthiest showcases of marine life and artefacts. Marine Museum is among the appealing places to visit in Lakshadweep Island as it educates the masses about the importance of aquatic life and has a breathtaking view. One can see distinct species of fish here. There is a shark skeleton here which is one of the most adored installations. Do add this museum to your list of places to visit in Lakshadweep.
+
+Location: Kavaratti 
+Time required: 1-2 hours
+Entry fee: INR 15
+Things To Do: Seek information on marine life
+Ideal For: Families " >
+<div class="card-content">
+<h3>Marine Museum: An Encounter With The Underwater World</h3>
+
+</div>
+</div>&emsp;
+
+<div class="card">
+<img src="dweep 6.webp" alt="Zukra Pool Villa"  class="clickable-img"
+data-title="Thinnakara Islands"
+data-description="Thinnakara Island is one of the Lakshadweep attractions, located at a 40-minute boat ride from Agatti. The island is the central hub for water sports and adventure. It feels like a private island with minimal hotels. Some even say that there are only twenty rooms on the whole island, so one must book beforehand. The beautiful lagoons and flawless coast make it a perfect spot for solo travellers who are looking for the best places to visit in Lakshadweep.
+
+Location: Lakshadweep 
+Time required: 1 day
+Entry fee: No entry fee
+Things To Do: Water sports, Relaxation
+Ideal For: Solo travellers" >
+<div class="card-content">
+<h3>Thinnakara Island: For Beautiful Lagoons</h3>
+
+
+</div>
+</div>
+
+</div>
+</div>
+
+<br><br>
+<center><h1> Let's begin your trip.... </h1></center>
+<br>
+<div class="container2">
+ 
+    &emsp;&emsp;&emsp;&emsp; &emsp;&emsp;&emsp;&emsp; &emsp;&emsp;&emsp;&emsp;
+    <div class="hotel">
+        <a href="https://samudram.utl.gov.in/sprt_Packages.aspx" target="_blank">
+            <img src="dweep 7.jpg" alt="Umaid Bhawan" width="600" height="400">
+            <p>Lakshadeep Islands</p>
+        </a>
+    </div>&emsp;&emsp; &emsp;&emsp;&emsp;&emsp; &emsp;&emsp;&emsp;&emsp; &emsp;&emsp;&emsp;&emsp;
+
+    <div class="hotel">
+        <a href="https://www.andamantourism.gov.in/boat_operators.php" target="_blank">
+            <img src="andaman 7.jpeg" alt="Umaid Bhawan" width="600" height="400">
+            <p> A & N Islands</p>
+        </a>
+    </div>&emsp;&emsp;
+
+</div>
+<div class="footer">
+      
+    <p>India Travel - Your Virtual Passage to India</p>
+    <p>Vijayawada, India | <a href="mailto:info@indiatravel.com">info@indiatravel.com</a></p>
+   
+    <p>&copy; 2025 India Travel</p>
+  
+</div>
+
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        let currentIndex = 0;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.remove('active');
+                if (i === index) {
+                    slide.classList.add('active');
+                }
+            });
+        }
+
+        function nextSlide() {
+            currentIndex = (currentIndex + 1) % slides.length;
+            showSlide(currentIndex);
+        }
+
+        function prevSlide() {
+            currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+            showSlide(currentIndex);
+        }
+
+        // Auto Slide Every 5 Seconds
+        setInterval(nextSlide, 5000);
+    </script>
+    <script>
+        const modal = document.getElementById("modal");
+const modalTitle = document.getElementById("modal-title");
+const modalImage = document.getElementById("modal-image");
+const modalDescription = document.getElementById("modal-description");
+const closeButton = document.querySelector(".close-btn");
+
+document.querySelectorAll(".clickable-img").forEach((img) => {
+    img.addEventListener("click", function () {
+        modalTitle.textContent = this.getAttribute("data-title");
+        modalImage.src = this.src;
+        modalDescription.textContent = this.getAttribute("data-description");
+        modal.style.display = "flex";
+    });
+});
+
+closeButton.addEventListener("click", function () {
+    modal.style.display = "none";
+});
+
+window.addEventListener("click", function (event) {
+    if (event.target === modal) {
+        modal.style.display = "none";
+    }
+});
+
+    </script>
+
+</div>
+</body>
+</html>

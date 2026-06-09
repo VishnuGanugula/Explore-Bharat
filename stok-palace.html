@@ -1,0 +1,120 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stok Palace Hotel</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        .welcome-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            background-color: #f8f4ee;
+        }
+        .welcome-text {
+            max-width: 50%;
+            text-align: left;
+            padding: 20px;
+        }
+        .welcome-image img {
+            max-width: 50%;
+            height: auto;
+            border-radius: 10px;
+        }
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 40px;
+        }
+        .gallery img {
+            width: 30%;
+            border-radius: 10px;
+            background-color: antiquewhite;
+        }
+        .booking-section {
+            padding: 40px;
+            background-color: #eee;
+        }
+        .booking-button {
+            padding: 15px 30px;
+            font-size: 18px;
+            background-color: #d32f2f;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1  style="color: #8b5e3c;">Stock Palace</h1>
+    <p>Towering over a hill overlooking the valley of Singey Sangpo, popularly known as the Indus River,
+         the 200-year old Stok Palace is an endearing landmark, historically, aesthetically, architecturally and socially.</p>
+    <!-- Welcome Section -->
+    <div class="welcome-section">
+        <div class="welcome-text">
+            <h1>Welcome to Stok Palace Hotel</h1>
+            <p>At Stok Palace Hotel is indeed a special one. The embodiment of everything Ladakhi,
+                 the Palace is the proud sentinel of a millennium of heritage, tangible and intangible with its enduring rituals and traditions, 
+       the mural adorned walls reverberating with the chants of our in house monastery. The cultural curiosities on display to the culinary magic 
+        created in our traditional kitchen, experiencing Stok Palace is experiencing the entire Ladakh, at least enough to convert anyone into a Ladakh lover.</p>
+        </div>
+        <div class="welcome-image">
+            <img src="welcome-image.jpeg" alt="Welcome to Stok Palace Hotel">
+        </div>
+    </div>
+
+    <!-- Image Gallery -->
+     <h1> Your Stay</h1>
+     <p>The Stok Palace continues to be the snug abode of the Namgyal dynasty with a rich legacy and heritage of a millennium. The exquisite decorations and the tasteful curation of every element, most of them antiques brings home the reality of the sophistication and finesse of this region and its artistic accomplishments even when isolated and far removed from the more accessible lands.
+
+        Stok Palace is now a boutique hotel, opening its doors to the hallowed hallways and courtyards with even a private monastery within.
+        
+        </p>
+    <div class="gallery">
+        <img src="stack1.jpeg" alt="Luxury Room">
+        <img src="stack3.jpg" alt="Beautiful Outdoor View">
+        <img src="stok2.jpeg" alt="Traditional Dining Experience">
+    </div>
+    <div class="welcome-section">
+        <div class="welcome-text">
+            <h1>The Great Outdoors</h1>
+            <p>Contrasting with its freshness, of orchards in bloom, fruits, flowers and fragrances suffusing everything, a lightness is in the air with cottages built with ancient techniques but modern tastes. Combined with a stay at the Stok Palace, Chulli Bagh offers the complete and inclusive experience of Ladakh.  </p>
+        </div>
+    </div>
+    <div class="gallery">
+        <img src="stock 6.png" alt="Luxury Room">
+        <img src="stock 4.png" alt="Beautiful Outdoor View">
+        <img src="stock 5.png" alt="Traditional Dining Experience">
+    </div>
+   <h1>Willow</h1>
+   <p>KICHEN & BAR</p>
+   <br><br>
+   <p>Embark on a culinary adventure at Willow Restaurant, where flavors from around the world converge in the breathtaking landscape of Ladakh. Indulge in the finest international cuisine amidst the serenity of the Himalayas. Bon appétit!</p>
+    <div class="gallery">
+        <img src="stock7.png" alt="Luxury Room">
+        <img src="stock8.jpeg" alt="Luxury Room">
+
+        <img src="stock10.jpeg" alt="Traditional Dining Experience">
+    </div>
+    <!-- Room Booking Section -->
+    <div class="booking-section">
+        <h2>Book Your Stay</h2>
+        <p>Reserve your room now and enjoy a luxurious experience at Stok Palace.</p><br><br>
+        <button class="booking-button" onclick="openBookingPortal()">Book Now</button>
+    </div>
+
+    <script>
+        function openBookingPortal() {
+            window.location.href = 'booking-portal.html';  // Replace with the actual URL of your booking portal
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taj Lake Palace, Udaipur</title>
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .container {
+            width: 100%;
+            height: 100vh;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .slider {
+            width: 100%;
+            height: 100%;
+            position: relative;
+        }
+
+        .slider img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+        }
+        
+
+        .slider img.active {
+            opacity: 1;
+        }
+
+        .buttons {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            transform: translateY(-50%);
+            padding: 0 20px;
+        }
+
+        .button {
+            background: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            font-size: 24px;
+            border-radius: 50%;
+        }
+
+        .button:hover {
+            background: rgba(0, 0, 0, 0.8);
+        }
+
+        .info {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            text-align: center;
+            color: white;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .info h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .info p {
+            font-size: 18px;
+        }
+       
+        
+        .booking-section {
+            padding: 40px;
+            background-color:#eee;
+        }
+        .booking-button {
+            padding: 15px 30px;
+            font-size: 18px;
+            background-color: #d32f2f;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+           
+        }
+        .container456 {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 50px 20px;
+            flex-wrap: wrap;
+            background-color:  antiquewhite;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+            width: 420px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 15px;
+        }
+        .container7 {
+    display: flex;
+    background-color: antiquewhite; ; /* Light grey background color */
+    padding: 10px; /* Add some padding around the container */
+  }
+  .container img {
+    margin: 5px;
+  }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="slider">
+            <img class="slide active" src="Ayurvedha 1.jpeg" alt="Hotel Image">
+            <img class="slide" src="Ayurvedha 2.jpeg" alt="Hotel Image">
+            <img class="slide" src="Ayurvedha 3.jpg" alt="Hotel Image">
+            <img class="slide" src="Ayurvedha 4.jpeg" alt="Hotel Image">
+            
+        </div>
+
+        <div class="buttons">
+            <button class="button" onclick="prevSlide()">◀</button>
+            <button class="button" onclick="nextSlide()">▶</button>
+        </div>
+
+        <div class="info">
+            <h1>Carnoustie</h1>
+            <h56>Ayurveda & Wellness Resort</h56>
+            <p>Experience royalty at this stunning luxury hotel.</p>
+        </div>
+    </div>
+    <br><br>
+    
+        <centre><h1>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+            Carnoustie Ayurveda Programmes</h1><br><br></centre>
+          <center><p>&emsp;&emsp;
+            &emsp;&emsp;&emsp;&emsp;Ayurveda & Yoga are ancient systems of belief which have gained global prominence among many as a mainstream lifestyle choice.
+             Carnoustie espouses this belief to the fullest and &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; offers a range of  treatments to its guests. 
+             Carnoustie Ayurveda & Wellness Resort is an award winning luxury Ayurveda Resort, offers its guests holistic treatments, combining practices &emsp;&emsp;&emsp;&emsp;of Ayurveda as Carnousties Signature Ayurveda Programmes.
+          </p><br><br></center>
+        <centre><h1>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+            Wellness At Carnoustie </h1><br><br></centre>
+    <centre><p>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;  Walk in. Feel your worries fade away and a calming serenity take over.
+Walk out re-energised. Let Ayurveda, Naturopathy and Yoga experts weave their magic &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+and restore the perfect mind, body and soul balance.
+    </p><br></centre>
+    <div class="container456">
+    <center><h1> Stay With Us</h1></center>
+    <br><br>
+    <p>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;We offer exquisitely furnished villas with private pools and timber-laden decks. Nestled amidst lush tropical greenery, each villa
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+         provides a tranquil retreat, allowing guests to experience the rare luxury of space and serenity.</p>
+    </div>
+ <div class="container456">
+    <div class="card">
+        <img src="Ayurvedha 5.jpg" alt="Punag Pool Villa">
+        <div class="card-content">
+            <h3>Punag Pool Villa</h3>
+            <p>With a built-up area of 236 sqm, Punag Pool Villa is a reflection of style, elegance & technology...</p>
+            
+        </div>
+    </div>&emsp;
+
+    <div class="card">
+        <img src="Ayurvedha 6.jpg" alt="Semantha Pool Villa">
+        <div class="card-content">
+            <h3>Semantha Pool Villa</h3>
+            <p>Semantha Pool Villa is a home away from home. It provides you with ultimate luxury & space...</p>
+            
+        </div>
+    </div>&emsp;
+
+    <div class="card">
+        <img src="Ayurvedha 7.jpg" alt="Zukra Pool Villa">
+        <div class="card-content">
+            <h3>Zukra Pool Villa</h3>
+            <p>Zukra Pool Villa is nestled between towering coconut trees & lush greenery...</p>
+            
+        </div>
+    </div>
+</div>
+<div class="container456">
+    <div class="card">
+        <img src="Ayurvedha 8.jpg" alt="Punag Pool Villa">
+        <div class="card-content">
+            <h3>Mallika Pool Villa</h3>
+            <p>Mallika Pool Villa, with its private pool & outdoor shower...</p>
+            
+        </div>
+    </div>&emsp;
+
+    <div class="card">
+        <img src="Ayurvedha 9.jpg" alt="Semantha Pool Villa">
+        <div class="card-content">
+            <h3>Akund Deluxe Villa</h3>
+            <p>Aesthically designed with a private deck & walk in dressers. 
+                It is set amidst beautifully designed landscaped gardens...</p>
+            
+        </div>
+    </div>&emsp;
+
+    <div class="card">
+        <img src="Ayurvedha 10.jpg" alt="Zukra Pool Villa">
+        <div class="card-content">
+            <h3>Carnoustie House boat</h3>
+            <p>The House boat is fully furnished and designed to make the guest experience the luxury of space and opulence...</p>
+            
+        </div>
+    </div>
+</div>
+ 
+<br><br><br>
+
+
+<centre><h1>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Dining at Carnoustie
+    </h1><br><br></centre>
+  <center><p>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+    Set amidst beautifully landscaped gardens, IDA & CHIMAERA serve you the local delicacies cooked to perfection. 
+    You can choose from an array of regional seafood delicacies at CHIMAERA, &emsp;&emsp;&emsp;&emsp;our sea food speciality restaurant.
+     If you yearn for the familiar, chefs at IDA serve multi- cuisine delicacies too.
+  </p><br>
+  <li>Ida – Multi - Cuisine Restaurant</li><br>
+  <li>Chimaera - Seafood Speciality</li><br>
+  <li>Note: We do not serve alcohol at the resort.</li><br><br></center>
+<center>
+    <div class="container7">
+        &emsp;&emsp;&emsp;&emsp;&emsp;
+<img src="Ayurvedha 11.jpg" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="Ayurvedha 12.jpg" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="Ayurvedha 13.jpg" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="Ayurvedha 14.jpg" alt="Photo 2" width="300" height="200"><br>
+    </div>
+    <div class="container7">
+        &emsp;&emsp;&emsp;&emsp;&emsp;
+<img src="Ayurvedha 15.jpg" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="Ayurvedha 16.jpg" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="Ayurvedha 17.jpg" alt="Photo 2" width="300" height="200">&emsp;&emsp;
+<img src="Ayurvedha 18.jpg" alt="Photo 2" width="300" height="200"><br>
+    </div>
+    <div class="booking-section">
+        <h2>Book Your Stay</h2>
+       
+        <p>Reserve your room now and enjoy a luxurious experience at Stok Palace.</p><br><br>
+        <button class="booking-button" onclick="openBookingPortal()">Book Now</button></center>
+    </div>
+<script>
+    function openBookingPortal() {
+        window.location.href = 'booking-portal.html';  // Replace with the actual URL of your booking portal
+    }
+</script>
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        let currentIndex = 0;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.remove('active');
+                if (i === index) {
+                    slide.classList.add('active');
+                }
+            });
+        }
+
+        function nextSlide() {
+            currentIndex = (currentIndex + 1) % slides.length;
+            showSlide(currentIndex);
+        }
+
+        function prevSlide() {
+            currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+            showSlide(currentIndex);
+        }
+
+        // Auto Slide Every 5 Seconds
+        setInterval(nextSlide, 5000);
+    </script>
+
+</div>
+</body>
+</html>

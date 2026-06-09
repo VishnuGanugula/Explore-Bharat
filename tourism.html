@@ -1,0 +1,478 @@
+<html>
+    <head>
+        <title> Explore Bharat </title>
+        <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo to the Side</title>
+    <link rel="stylesheet" href="styles.css">
+
+        
+    </head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="LOGO BHARAT.jpg" alt="India Travel Logo">
+            <div class="logo-text">
+                <span>Explore Bharat</span><br>
+                <span class="tagline">Your Virtual Passage to India...</span>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="tourism.html">Home</a></li>
+            <li><a href="Top destinations.html">Destinations</a></li>
+            <li><a href="Luxury trains.html">Luxury Trains</a></li>
+            <li><a href="Luxury Hotels.html">Luxury Hotels</a></li>
+            <li><a href="ISLANDS.html">Islands</a></li>
+        </ul>
+        </ul>
+        <div class="profile-container">
+            <button id="profileBtn">👤 <span id="profileName">User</span> ▼</button>
+            <div class="dropdown hidden" id="profileDropdown">
+                <p id="userEmail"></p>
+                <br>
+                <button id="logoutBtn" style="height: 1%;">Logout</button>
+            </div>
+        </div>
+        
+    </nav>
+   
+     <!-- Closed the <nav> tag properly -->
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+        const hotelsBtn = document.getElementById("hotelsBtn");
+        const hotelsDropdown = document.getElementById("hotelsDropdown");
+    
+        hotelsBtn.addEventListener("click", function (event) {
+            event.preventDefault();
+            hotelsDropdown.classList.toggle("show"); // Toggle visibility
+        });
+    
+        // Prevent closing when clicking inside dropdown
+        hotelsDropdown.addEventListener("click", function (event) {
+            event.stopPropagation();
+        });
+    
+        // Close dropdown when clicking outside
+        document.addEventListener("click", function (event) {
+            if (!hotelsBtn.contains(event.target) && !hotelsDropdown.contains(event.target)) {
+                hotelsDropdown.classList.remove("show");
+            }
+        });
+    });
+    
+            </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+    const profileBtn = document.getElementById("profileBtn");
+    const profileDropdown = document.getElementById("profileDropdown");
+    const logoutBtn = document.getElementById("logoutBtn");
+    const profileName = document.getElementById("profileName");
+    const userEmail = document.getElementById("userEmail");
+
+    let loggedInUser = localStorage.getItem("loggedInUser");
+
+    if (loggedInUser) {
+        try {
+            loggedInUser = JSON.parse(loggedInUser);
+            profileName.textContent = loggedInUser.name;
+            userEmail.textContent = loggedInUser.email;
+            logoutBtn.style.display = "inline-block";
+        } catch (error) {
+            console.error("Error parsing loggedInUser:", error);
+            localStorage.removeItem("loggedInUser");
+            profileName.textContent = "User";
+            logoutBtn.style.display = "none";
+        }
+    } else {
+        // User not logged in; show default username and hide logout button
+        profileName.textContent = "Guest";
+        logoutBtn.style.display = "none";
+    }
+
+    profileBtn.addEventListener("click", function (event) {
+        profileDropdown.classList.toggle("hidden");
+        event.stopPropagation();
+    });
+
+    document.addEventListener("click", function (event) {
+        if (!profileBtn.contains(event.target) && !profileDropdown.contains(event.target)) {
+            profileDropdown.classList.add("hidden");
+        }
+    });
+
+    logoutBtn.addEventListener("click", function () {
+        localStorage.removeItem("loggedInUser");
+        window.location.href = "tourism.html";
+    });
+});
+
+    </script>
+
+    <div class="container">
+        <div class="slider">
+            <img class="slide active" src="gateway.jpeg" alt="Hotel Image">
+            <img class="slide active" src="taj.png" alt="Hotel Image">
+            <img class="slide active" src="lotus.jpg" alt="Hotel Image">
+            <img class="slide" src="garuda.jpg" alt="Hotel Image">
+            <img class="slide active" src="redfort.jpg" alt="Hotel Image">
+            <img class="slide" src="hampi.jpg" alt="Hotel Image">
+            <img class="slide" src="hawa mahal.jpg" alt="Hotel Image">
+        </div>
+
+        <div class="buttons">
+            <button class="button" onclick="prevSlide()">◀</button>
+            <button class="button" onclick="nextSlide()">▶</button>
+        </div>
+        
+
+        <div class="info">
+            <h1>Bharat</h1>
+            <p>THE ETERNAL SOUL OF CIVILIZATION</p>
+        </div>
+    </div>
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        let currentIndex = 0;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.remove('active');
+                if (i === index) {
+                    slide.classList.add('active');
+                }
+            });
+        }
+
+        function nextSlide() {
+            currentIndex = (currentIndex + 1) % slides.length;
+            showSlide(currentIndex);
+        }
+
+        function prevSlide() {
+            currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+            showSlide(currentIndex);
+        }
+
+        // Auto Slide Every 5 Seconds
+        setInterval(nextSlide, 5000);
+    </script><div class="marquee-container12">
+            <marquee behavior="scroll" direction="left">
+                Incredible !ndia
+               </marquee>
+            </div>
+  
+    <div class="marquee-container">
+    <center>
+    <h2 style="color: rgb(231, 228, 228); background-color: rgb(216, 83, 83); height:5%; "><b>India: A Land of Timeless Wonders and Infinite Colors</b></h2>
+</center>
+    <div class="container">
+        &emsp;&emsp;&emsp;&emsp; &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+        <img src="india.webp" alt="Description of photo" class="side-photo">
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+    </div><br><br>
+     <center><h3 style="background-color: rgb(215, 53, 53); height: 5%;"> THE REAL INDIA REVEALED </h3></center>
+     <div class="video-container">
+        <video width="600" controls>
+          <source src="satwik india.mp4" type="video/mp4">
+        </video>
+      </div>
+      <br><br>
+      <center><h3 style="background-color: rgb(215, 53, 53); height:5%;"> Exquisite craftsof timeless tradition </h3></center>
+        <div class="welcome-section1">
+           
+            <div class="container6">
+                 <div class="carousel-container">
+                     <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+                         <div class="carousel-slide">
+                            <div class="carousel-item">
+                                <div class="card">
+                                    <img src="uttarakandh.jpeg" alt=" Patan Patola">
+                                    <div class="card-content">
+                                        <p class="state">uttarakandh</p>
+                                        <h3>Aipan</h3>
+                                      </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card">
+                                    <img src="jammu.jpeg" alt="Silver Filigree of Karimnagar">
+                                    <div class="card-content">
+                                        <p class="state">jammu and Kashmir</p>
+                                        <h3>Walnut Wood Carving</h3>
+                                    </div>
+                                </div> 
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card">
+                                    <img src="karanataka.jpeg" alt="Bastar Dhokra">
+                                    <div class="card-content">
+                                        <p class="state">karanataka</p>
+                                        <h3>Channapatna Toys & Dolls</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card">
+                                    <img src="kerala.jpeg" alt="Phulkari">
+                                    <div class="card-content">
+                                        <p class="state">kerala</p>
+                                        <h3>Arnmula Kannadi</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card">
+                                    <img src="odisa craft.jpg" alt="Silver Filigree of Karimnagar">
+                                    <div class="card-content">
+                                        <p class="state">Odisha</p>
+                                        <h3>Oriya Utkalika</h3>
+                                    </div>
+                                </div> 
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card">
+                                    <img src="utter pradesh.jpeg" alt="Khatwa Patch Work">
+                                    <div class="card-content">
+                                        <p class="state">Uttar Pradesh</p>
+                                        <h3>Zardozi Embroidery</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card">
+                                    <img src="maharashtra.jpeg" alt="Muga Silk">
+                                    <div class="card-content">
+                                        <p class="state">maharashtra</p>
+                                        <h3>Warli Painting</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card">
+                                    <img src="Madhaya pradesh.jpeg" alt="Durgi Stone Carvings">
+                                    <div class="card-content">
+                                        <p class="state">Madhaya pradesh</p>
+                                        <h3>Bagh Prints of Madhaya pradesh</h3>
+                                    </div>
+                                </div>  
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card">
+                                    <img src="mizoram.jpeg" alt="Santipore Saree">
+                                    <div class="card-content">
+                                        <p class="state">mizoram</p>
+                                        <h3>Paunchei</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card">
+                                    <img src="west bengal.jpeg" alt="Santipore Saree">
+                                    <div class="card-content">
+                                        <p class="state">West Bengal</p>
+                                        <h3>Santipore Saree</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card">
+                                    <img src="andhra.jpeg" alt="Durgi Stone Carvings">
+                                    <div class="card-content">
+                                        <p class="state">Andhra Pradesh</p>
+                                        <h3>Durgi Stone Carvings</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card">
+                                    <img src="assam.jpeg" alt="Muga Silk">
+                                    <div class="card-content">
+                                        <p class="state">Assam</p>
+                                        <h3>Muga Silk</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card">
+                                    <img src="bhiar.jpeg" alt="Khatwa Patch Work">
+                                    <div class="card-content">
+                                        <p class="state">Bihar</p>
+                                        <h3>Applique – Khatwa Patch Work of Bihar</h3>
+                                    </div>
+                                </div> 
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card">
+                                    <img src="punjab.jpeg" alt="Phulkari">
+                                    <div class="card-content">
+                                        <p class="state">punjab</p>
+                                        <h3>Phulkari</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card">
+                                    <img src="chhatisgarh.jpeg" alt="Bastar Dhokra">
+                                    <div class="card-content">
+                                        <p class="state">chhattisgarh</p>
+                                        <h3>Bastar Dhokra</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card">
+                                    <img src="Telegana.jpeg" alt="Silver Filigree of Karimnagar">
+                                    <div class="card-content">
+                                        <p class="state"> Telengana </p>
+                                        <h3>Silver Filigree of Karimnagar</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card">
+                                    <img src="gujarat.jpeg" alt=" Patan Patola">
+                                    <div class="card-content">
+                                        <p class="state">Gujarat</p>
+                                        <h3>Patan Patola</h3>
+                                    </div>
+                                </div>  
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card">
+                                    <img src="rajasthan.jpeg" alt="kathputlis">
+                                    <div class="card-content">
+                                        <p class="state">rajasthan</p>
+                                        <h3>kathputlis</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                              <div class="card">
+                                   <img src="sikkim craft.jpg" alt=" Patan Patola">
+                                      <div class="card-content">
+                                       <p class="state">Sikkim</p>
+                                       <h3>Mask Making</h3>
+                                     </div>
+                                 </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card">
+                                     <img src="Tamil-Nadu-Handicrafts.jpg" alt=" Patan Patola">
+                                        <div class="card-content">
+                                         <p class="state">Tamil Nadu</p>
+                                         <h3>Thanjavur paintings</h3>
+                                       </div>
+                                   </div>
+                             </div>
+                             <div class="carousel-item">
+                                <div class="card">
+                                     <img src="goa hand.jpg" alt=" Patan Patola">
+                                        <div class="card-content">
+                                         <p class="state">Goa</p>
+                                         <h3>Bamboo Craft</h3>
+                                       </div>
+                                   </div>
+                              </div>
+                              <div class="carousel-item">
+                                <div class="card">
+                                     <img src="himachal pradesh craft.jpeg" alt=" Patan Patola">
+                                        <div class="card-content">
+                                         <p class="state">Himachal Pradesh</p>
+                                         <h3>METAL CRAFT</h3>
+                                       </div>
+                                   </div>
+                              </div>
+                              <div class="carousel-item">
+                                <div class="card">
+                                     <img src="haryana craft.jpg" alt=" Patan Patola">
+                                        <div class="card-content">
+                                         <p class="state">Haryana</p>
+                                         <h3>Sculptures</h3>
+                                       </div>
+                                   </div>
+                              </div>
+                              <div class="carousel-item">
+                                <div class="card">
+                                     <img src="nagaland craft.webp" alt=" Patan Patola">
+                                        <div class="card-content">
+                                         <p class="state">Naga Land</p>
+                                         <h3>Pottery and Earthenware</h3>
+                                       </div>
+                                   </div>
+                              </div>
+                              
+                         </div>
+                     <button class="next" onclick="moveSlide(1)">&#10095;</button>
+                 </div>
+            </div>
+        </div>  
+       <br><br>
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+                let currentIndex = 0;
+                const slideContainer = document.querySelector(".carousel-slide");
+                const items = document.querySelectorAll(".carousel-item");
+                const totalItems = items.length;
+                const itemWidth = items[0].offsetWidth; // Get the width of one item
+    
+                document.querySelector(".prev").addEventListener("click", () => moveSlide(-1));
+                document.querySelector(".next").addEventListener("click", () => moveSlide(1));
+    
+                function moveSlide(direction) {
+                    currentIndex += direction;
+    
+                    if (currentIndex < 0) {
+                        currentIndex = totalItems - 1;
+                    } else if (currentIndex >= totalItems) {
+                        currentIndex = 0;
+                    }
+    
+                    slideContainer.style.transform = `translateX(-${currentIndex * itemWidth}px)`;
+                }
+            });
+        </script>
+    
+    <div class="welcome-section12">
+        <div class="welcome-text12">
+            <h1>ABOUT INDIA</h1>
+            <p style="color:rgb(2, 3, 4);"><br><br>
+                India is a country where culture resonates, tradition speaks, beauty entices,<br>
+                 and variety fascinates. India’s religious, linguistic, and cultural diversity is unsurpassed.<br>
+                  India is known for its rich history, many ethnicities, and enormous landscapes.<br><br>
+                In the words of Mark Twain, “India is the cradle of the human race, the birthplace of human speech,
+                 the mother of history, the grandmother of legend and the great-grandmother of tradition.”
+            </p>
+        </div>
+        <div class="welcome-image12">
+            <img src="gate.jpg" alt="Welcome to Stok Palace Hotel">
+        </div>
+    </div>
+    <br><br>
+    <div class="booking-section">
+        <center><h2> Let's begin your trip </h2><br>
+            <div class="logo1">
+                <img src="LOGO BHARAT.jpg" alt="India Travel Logo"> 
+                <div>
+        <p>&emsp;&emsp;Whether you’re looking to explore the world or just get away for the weekend, our travel experts can help you plan the perfect trip. 
+            We’ll work with you to find the best destination, transportation, and lodging to fit your needs and budget. So pack your bags and let us help you explore the world!</p><br><br>
+        <button class="booking-button" onclick="openBookingPortal()">Contact Us</button>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</center>
+    </div>
+    <div class="footer">
+      
+        <p>India Travel - Your Virtual Passage to India</p>
+        <p>Vijayawada, India | <a href="mailto:info@indiatravel.com">info@indiatravel.com</a></p>
+        <p>&copy; 2025 India Travel</p>
+    </div>
+   
+ 
+    <script>
+        function openBookingPortal() {
+            window.location.href = 'booking-portal23.html';  // Replace with the actual URL of your booking portal
+        }
+    </script>
+ 
+    
+    
+</div>
+</body>
